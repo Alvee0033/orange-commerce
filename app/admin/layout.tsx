@@ -2,6 +2,7 @@ import React from 'react';
 import AdminSidebar from '@/components/admin/AdminSidebar';
 import { Bell, Search } from 'lucide-react';
 import PageTransition from '@/components/admin/PageTransition';
+import AdminMobileHeader from '@/components/admin/AdminMobileHeader';
 
 export default function AdminLayout({
   children,
@@ -9,16 +10,19 @@ export default function AdminLayout({
   children: React.ReactNode;
 }) {
   return (
-    <div className="min-h-screen bg-neutral-50">
-      <AdminSidebar />
-      <div className="pl-64">
-        {/* Admin Header */}
-        <header className="h-16 bg-white/80 backdrop-blur-md border-b border-border fixed top-0 right-0 left-64 z-30 px-6 flex items-center justify-between">
+    <div className="min-h-screen bg-neutral-50 flex flex-col lg:block">
+      <AdminMobileHeader />
+      <div className="hidden lg:block">
+        <AdminSidebar />
+      </div>
+      <div className="lg:pl-64 flex-grow">
+        {/* Admin Header - Desktop Only */}
+        <header className="h-16 bg-white/80 backdrop-blur-md border-b border-border fixed top-0 right-0 left-64 z-30 px-6 hidden lg:flex items-center justify-between">
           <div className="relative w-96">
             <Search className="absolute left-3 top-1/2 -translate-y-1/2 text-gray-400 w-4 h-4" />
-            <input 
-              type="text" 
-              placeholder="Search everything here..." 
+            <input
+              type="text"
+              placeholder="Search everything here..."
               className="w-full bg-muted/50 border border-transparent rounded-xl pl-10 pr-4 py-2 text-sm focus:border-primary focus:bg-white transition-all outline-none"
             />
           </div>
@@ -42,7 +46,7 @@ export default function AdminLayout({
         </header>
 
         {/* Admin Main Content */}
-        <main className="pt-16 p-8">
+        <main className="p-4 md:p-8 lg:pt-24 mt-0 lg:mt-0">
           <PageTransition>
             {children}
           </PageTransition>
