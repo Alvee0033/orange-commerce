@@ -3,13 +3,13 @@
 import React from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { 
-  LayoutDashboard, 
-  Package, 
-  ShoppingCart, 
-  Users, 
-  Settings, 
-  BarChart3, 
+import {
+  LayoutDashboard,
+  Package,
+  ShoppingCart,
+  Users,
+  Settings,
+  BarChart3,
   LogOut,
   ChevronRight
 } from 'lucide-react';
@@ -23,11 +23,17 @@ const menuItems = [
   { icon: Settings, label: 'Settings', href: '/admin/settings' },
 ];
 
-const AdminSidebar = () => {
+const AdminSidebar = ({ isMobile = false, onClose }: { isMobile?: boolean, onClose?: () => void }) => {
   const pathname = usePathname();
 
+  const handleLinkClick = () => {
+    if (isMobile && onClose) {
+      onClose();
+    }
+  };
+
   return (
-    <aside className="w-64 h-screen bg-white border-r border-border fixed left-0 top-0 z-40 flex flex-col">
+    <aside className={`${isMobile ? 'w-full h-full' : 'w-64 h-screen fixed left-0 top-0'} bg-white border-r border-border z-40 flex flex-col`}>
       <div className="p-6">
         <Link href="/" className="flex items-center gap-2">
           <div className="w-8 h-8 rounded-full bg-primary flex items-center justify-center">
@@ -46,11 +52,11 @@ const AdminSidebar = () => {
             <Link
               key={item.href}
               href={item.href}
-              className={`flex items-center justify-between p-3 rounded-xl transition-all duration-200 group ${
-                isActive 
-                  ? 'bg-primary text-white shadow-lg shadow-primary/20' 
-                  : 'text-gray hover:bg-primary-light hover:text-primary'
-              }`}
+              onClick={handleLinkClick}
+              className={`flex items-center justify-between p-3 rounded-xl transition-all duration-200 group ${isActive
+                ? 'bg-primary text-white shadow-lg shadow-primary/20'
+                : 'text-gray hover:bg-primary-light hover:text-primary'
+                }`}
             >
               <div className="flex items-center gap-3">
                 <item.icon size={20} className={isActive ? 'text-white' : 'group-hover:text-primary'} />
