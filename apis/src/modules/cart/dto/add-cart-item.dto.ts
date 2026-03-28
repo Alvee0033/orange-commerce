@@ -1,0 +1,17 @@
+import { ApiProperty } from '@nestjs/swagger';
+import { IsInt, IsString, Min } from 'class-validator';
+
+export class AddCartItemDto {
+  @ApiProperty()
+  @IsString()
+  userId!: string;
+
+  @ApiProperty()
+  @IsString()
+  productId!: string;
+
+  @ApiProperty()
+  @IsInt()
+  @Min(1)
+  quantity!: number;
+}

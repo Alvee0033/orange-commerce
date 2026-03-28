@@ -1,0 +1,62 @@
+[
+  {
+    "id": "mobile",
+    "name": "Mobile",
+    "icon": "Smartphone",
+    "image": "https://placehold.co/100x100/FF6B00/white?text=Mobile"
+  },
+  {
+    "id": "laptop",
+    "name": "Laptop",
+    "icon": "Laptop",
+    "image": "https://placehold.co/100x100/FF6B00/white?text=Laptop"
+  },
+  {
+    "id": "tablet",
+    "name": "Tablet",
+    "icon": "Tablet",
+    "image": "https://placehold.co/100x100/FF6B00/white?text=Tablet"
+  },
+  {
+    "id": "smartwatch",
+    "name": "Smart Watch",
+    "icon": "Watch",
+    "image": "https://placehold.co/100x100/FF6B00/white?text=Watch"
+  },
+  {
+    "id": "headphones",
+    "name": "Headphones",
+    "icon": "Headphones",
+    "image": "https://placehold.co/100x100/FF6B00/white?text=Headphones"
+  },
+  {
+    "id": "camera",
+    "name": "Camera",
+    "icon": "Camera",
+    "image": "https://placehold.co/100x100/FF6B00/white?text=Camera"
+  },
+  {
+    "id": "gaming",
+    "name": "Gaming",
+    "icon": "Gamepad2",
+    "image": "https://placehold.co/100x100/FF6B00/white?text=Gaming"
+  },
+  {
+    "id": "accessories",
+    "name": "Accessories",
+    "icon": "Cable",
+    "image": "https://placehold.co/100x100/FF6B00/white?text=Gadgets"
+  },
+  {
+    "id": "speaker",
+    "name": "Speaker",
+    "icon": "Speaker",
+    "image": "https://placehold.co/100x100/FF6B00/white?text=Speaker"
+  },
+  {
+    "id": "tv-monitor",
+    "name": "TV & Monitor",
+    "icon": "Tv",
+    "image": "https://placehold.co/100x100/FF6B00/white?text=TV"
+  }
+]

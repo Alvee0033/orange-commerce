@@ -1,0 +1,12 @@
+[
+  { "id": "apple", "name": "Apple", "logo": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg" },
+  { "id": "samsung", "name": "Samsung", "logo": "https://upload.wikimedia.org/wikipedia/commons/2/24/Samsung_Logo.svg" },
+  { "id": "xiaomi", "name": "Xiaomi", "logo": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Xiaomi_logo_%282021-%29.svg" },
+  { "id": "realme", "name": "Realme", "logo": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Realme_logo.svg" },
+  { "id": "oppo", "name": "OPPO", "logo": "https://upload.wikimedia.org/wikipedia/commons/0/01/OPPO_Logo.svg" },
+  { "id": "vivo", "name": "Vivo", "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Vivo_logo.svg" },
+  { "id": "oneplus", "name": "OnePlus", "logo": "https://upload.wikimedia.org/wikipedia/commons/2/22/OnePlus_Logo.svg" },
+  { "id": "huawei", "name": "Huawei", "logo": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Huawei_logo.svg" },
+  { "id": "lenovo", "name": "Lenovo", "logo": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Lenovo_logo_2015.svg" },
+  { "id": "hp", "name": "HP", "logo": "https://upload.wikimedia.org/wikipedia/commons/a/ad/HP_logo_2012.svg" }
+]

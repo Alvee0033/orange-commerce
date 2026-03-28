@@ -1,0 +1,1922 @@
+[
+  {
+    "id": "prod-1",
+    "name": "Lenovo Tablet 1",
+    "brand": "Lenovo",
+    "category": "Tablet",
+    "price": 99189,
+    "originalPrice": 145866,
+    "discount": 32,
+    "rating": "5.0",
+    "reviewCount": 153,
+    "image": "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?q=80&w=800&auto=format&fit=crop",
+    "badge": null,
+    "isNew": false,
+    "isSale": true,
+    "isHot": false,
+    "stock": 47,
+    "description": "Experience the best Tablet from Lenovo. This premium device offers cutting-edge technology and sleek design.",
+    "specs": [
+      {
+        "key": "Warranty",
+        "value": "1 Year Official"
+      },
+      {
+        "key": "Condition",
+        "value": "Brand New"
+      },
+      {
+        "key": "Availability",
+        "value": "In Stock"
+      }
+    ]
+  },
+  {
+    "id": "prod-2",
+    "name": "Anker Accessories 2",
+    "brand": "Anker",
+    "category": "Accessories",
+    "price": 20141,
+    "originalPrice": 22132,
+    "discount": 9,
+    "rating": "4.7",
+    "reviewCount": 36,
+    "image": "https://images.unsplash.com/photo-1615526675159-e248c3021d3f?q=80&w=800&auto=format&fit=crop",
+    "badge": "New",
+    "isNew": true,
+    "isSale": true,
+    "isHot": false,
+    "stock": 48,
+    "description": "Experience the best Accessories from Anker. This premium device offers cutting-edge technology and sleek design.",
+    "specs": [
+      {
+        "key": "Warranty",
+        "value": "1 Year Official"
+      },
+      {
+        "key": "Condition",
+        "value": "Brand New"
+      },
+      {
+        "key": "Availability",
+        "value": "In Stock"
+      }
+    ]
+  },
+  {
+    "id": "prod-3",
+    "name": "Sony Camera 3",
+    "brand": "Sony",
+    "category": "Camera",
+    "price": 44736,
+    "originalPrice": 44736,
+    "discount": 0,
+    "rating": "4.0",
+    "reviewCount": 17,
+    "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?q=80&w=800&auto=format&fit=crop",
+    "badge": "New",
+    "isNew": true,
+    "isSale": false,
+    "isHot": true,
+    "stock": 5,
+    "description": "Experience the best Camera from Sony. This premium device offers cutting-edge technology and sleek design.",
+    "specs": [
+      {
+        "key": "Warranty",
+        "value": "1 Year Official"
+      },
+      {
+        "key": "Condition",
+        "value": "Brand New"
+      },
+      {
+        "key": "Availability",
+        "value": "In Stock"
+      }
+    ]
+  },
+  {
+    "id": "prod-4",
+    "name": "Anker Accessories 4",
+    "brand": "Anker",
+    "category": "Accessories",
+    "price": 98129,
+    "originalPrice": 98129,
+    "discount": 0,
+    "rating": "4.3",
+    "reviewCount": 363,
+    "image": "https://images.unsplash.com/photo-1625772299848-391b6a87d7b3?q=80&w=800&auto=format&fit=crop",
+    "badge": "New",
+    "isNew": true,
+    "isSale": false,
+    "isHot": true,
+    "stock": 9,
+    "description": "Experience the best Accessories from Anker. This premium device offers cutting-edge technology and sleek design.",
+    "specs": [
+      {
+        "key": "Warranty",
+        "value": "1 Year Official"
+      },
+      {
+        "key": "Condition",
+        "value": "Brand New"
+      },
+      {
+        "key": "Availability",
+        "value": "In Stock"
+      }
+    ]
+  },
+  {
+    "id": "prod-5",
+    "name": "Baseus Accessories 5",
+    "brand": "Baseus",
+    "category": "Accessories",
+    "price": 70392,
+    "originalPrice": 70392,
+    "discount": 0,
+    "rating": "5.0",
+    "reviewCount": 384,
+    "image": "https://images.unsplash.com/photo-1611186871391-b557555ca70a?q=80&w=800&auto=format&fit=crop",
+    "badge": null,
+    "isNew": false,
+    "isSale": false,
+    "isHot": false,
+    "stock": 15,
+    "description": "Experience the best Accessories from Baseus. This premium device offers cutting-edge technology and sleek design.",
+    "specs": [
+      {
+        "key": "Warranty",
+        "value": "1 Year Official"
+      },
+      {
+        "key": "Condition",
+        "value": "Brand New"
+      },
+      {
+        "key": "Availability",
+        "value": "In Stock"
+      }
+    ]
+  },
+  {
+    "id": "prod-6",
+    "name": "Xiaomi Tablet 6",
+    "brand": "Xiaomi",
+    "category": "Tablet",
+    "price": 127703,
+    "originalPrice": 127703,
+    "discount": 0,
+    "rating": "4.2",
+    "reviewCount": 206,
+    "image": "https://images.unsplash.com/photo-1585790050230-5dd28404ccb9?q=80&w=800&auto=format&fit=crop",
+    "badge": null,
+    "isNew": false,
+    "isSale": false,
+    "isHot": false,
+    "stock": 30,
+    "description": "Experience the best Tablet from Xiaomi. This premium device offers cutting-edge technology and sleek design.",
+    "specs": [
+      {
+        "key": "Warranty",
+        "value": "1 Year Official"
+      },
+      {
+        "key": "Condition",
+        "value": "Brand New"
+      },
+      {
+        "key": "Availability",
+        "value": "In Stock"
+      }
+    ]
+  },
+  {
+    "id": "prod-7",
+    "name": "Bose Headphones 7",
+    "brand": "Bose",
+    "category": "Headphones",
+    "price": 119589,
+    "originalPrice": 142367,
+    "discount": 16,
+    "rating": "3.6",
+    "reviewCount": 326,
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?q=80&w=800&auto=format&fit=crop",
+    "badge": "New",
+    "isNew": true,
+    "isSale": true,
+    "isHot": false,
+    "stock": 8,
+    "description": "Experience the best Headphones from Bose. This premium device offers cutting-edge technology and sleek design.",
+    "specs": [
+      {
+        "key": "Warranty",
+        "value": "1 Year Official"
+      },
+      {
+        "key": "Condition",
+        "value": "Brand New"
+      },
+      {
+        "key": "Availability",
+        "value": "In Stock"
+      }
+    ]
+  },
+  {
+    "id": "prod-8",
+    "name": "Apple Headphones 8",
+    "brand": "Apple",
+    "category": "Headphones",
+    "price": 105155,
+    "originalPrice": 105155,
+    "discount": 0,
+    "rating": "3.7",
+    "reviewCount": 476,
+    "image": "https://images.unsplash.com/photo-1546435770-a3e426fb472b?q=80&w=800&auto=format&fit=crop",
+    "badge": null,
+    "isNew": false,
+    "isSale": false,
+    "isHot": false,
+    "stock": 45,
+    "description": "Experience the best Headphones from Apple. This premium device offers cutting-edge technology and sleek design.",
+    "specs": [
+      {
+        "key": "Warranty",
+        "value": "1 Year Official"
+      },
+      {
+        "key": "Condition",
+        "value": "Brand New"
+      },
+      {
+        "key": "Availability",
+        "value": "In Stock"
+      }
+    ]
+  },
+  {
+    "id": "prod-9",
+    "name": "Apple Tablet 9",
+    "brand": "Apple",
+    "category": "Tablet",
+    "price": 14751,
+    "originalPrice": 14751,
+    "discount": 0,
+    "rating": "4.5",
+    "reviewCount": 53,
+    "image": "https://images.unsplash.com/photo-1561154483-a93bdad3c81e?q=80&w=800&auto=format&fit=crop",
+    "badge": null,
+    "isNew": false,
+    "isSale": false,
+    "isHot": false,
+    "stock": 27,
+    "description": "Experience the best Tablet from Apple. This premium device offers cutting-edge technology and sleek design.",
+    "specs": [
+      {
+        "key": "Warranty",
+        "value": "1 Year Official"
+      },
+      {
+        "key": "Condition",
+        "value": "Brand New"
+      },
+      {
+        "key": "Availability",
+        "value": "In Stock"
+      }
+    ]
+  },
+  {
+    "id": "prod-10",
+    "name": "Razer Gaming 10",
+    "brand": "Razer",
+    "category": "Gaming",
+    "price": 86777,
+    "originalPrice": 92315,
+    "discount": 6,
+    "rating": "3.7",
+    "reviewCount": 74,
+    "image": "/images/products/gaming-console.png",
+    "badge": null,
+    "isNew": false,
+    "isSale": true,
+    "isHot": false,
+    "stock": 33,
+    "description": "Experience the best Gaming from Razer. This premium device offers cutting-edge technology and sleek design.",
+    "specs": [
+      {
+        "key": "Warranty",
+        "value": "1 Year Official"
+      },
+      {
+        "key": "Condition",
+        "value": "Brand New"
+      },
+      {
+        "key": "Availability",
+        "value": "In Stock"
+      }
+    ]
+  },
+  {
+    "id": "prod-11",
+    "name": "Xiaomi Tablet 11",
+    "brand": "Xiaomi",
+    "category": "Tablet",
+    "price": 144029,
+    "originalPrice": 175645,
+    "discount": 18,
+    "rating": "3.5",
+    "reviewCount": 498,
+    "image": "https://images.unsplash.com/photo-1589739900243-4b52cd9b104e?q=80&w=800&auto=format&fit=crop",
+    "badge": null,
+    "isNew": false,
+    "isSale": true,
+    "isHot": false,
+    "stock": 42,
+    "description": "Experience the best Tablet from Xiaomi. This premium device offers cutting-edge technology and sleek design.",
+    "specs": [
+      {
+        "key": "Warranty",
+        "value": "1 Year Official"
+      },
+      {
+        "key": "Condition",
+        "value": "Brand New"
+      },
+      {
+        "key": "Availability",
+        "value": "In Stock"
+      }
+    ]
+  },
+  {
+    "id": "prod-12",
+    "name": "Xiaomi Smart Watch 12",
+    "brand": "Xiaomi",
+    "category": "Smart Watch",
+    "price": 63977,
+    "originalPrice": 71884,
+    "discount": 11,
+    "rating": "3.2",
+    "reviewCount": 189,
+    "image": "https://images.unsplash.com/photo-1546868871-7041f2a55e12?q=80&w=800&auto=format&fit=crop",
+    "badge": null,
+    "isNew": false,
+    "isSale": true,
+    "isHot": false,
+    "stock": 34,
+    "description": "Experience the best Smart Watch from Xiaomi. This premium device offers cutting-edge technology and sleek design.",
+    "specs": [
+      {
+        "key": "Warranty",
+        "value": "1 Year Official"
+      },
+      {
+        "key": "Condition",
+        "value": "Brand New"
+      },
+      {
+        "key": "Availability",
+        "value": "In Stock"
+      }
+    ]
+  },
+  {
+    "id": "prod-13",
+    "name": "HP Laptop 13",
+    "brand": "HP",
+    "category": "Laptop",
+    "price": 145219,
+    "originalPrice": 145219,
+    "discount": 0,
+    "rating": "4.4",
+    "reviewCount": 39,
+    "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?q=80&w=800&auto=format&fit=crop",
+    "badge": null,
+    "isNew": false,
+    "isSale": false,
+    "isHot": false,
+    "stock": 7,
+    "description": "Experience the best Laptop from HP. This premium device offers cutting-edge technology and sleek design.",
+    "specs": [
+      {
+        "key": "Warranty",
+        "value": "1 Year Official"
+      },
+      {
+        "key": "Condition",
+        "value": "Brand New"
+      },
+      {
+        "key": "Availability",
+        "value": "In Stock"
+      }
+    ]
+  },
+  {
+    "id": "prod-14",
+    "name": "Anker Accessories 14",
+    "brand": "Anker",
+    "category": "Accessories",
+    "price": 4662,
+    "originalPrice": 4662,
+    "discount": 0,
+    "rating": "3.8",
+    "reviewCount": 193,
+    "image": "https://images.unsplash.com/photo-1631501483344-934304892231?q=80&w=800&auto=format&fit=crop",
+    "badge": null,
+    "isNew": false,
+    "isSale": false,
+    "isHot": false,
+    "stock": 42,
+    "description": "Experience the best Accessories from Anker. This premium device offers cutting-edge technology and sleek design.",
+    "specs": [
+      {
+        "key": "Warranty",
+        "value": "1 Year Official"
+      },
+      {
+        "key": "Condition",
+        "value": "Brand New"
+      },
+      {
+        "key": "Availability",
+        "value": "In Stock"
+      }
+    ]
+  },
+  {
+    "id": "prod-15",
+    "name": "Bose Headphones 15",
+    "brand": "Bose",
+    "category": "Headphones",
+    "price": 50032,
+    "originalPrice": 75806,
+    "discount": 34,
+    "rating": "4.2",
+    "reviewCount": 382,
+    "image": "https://images.unsplash.com/photo-1484704849700-f032a568e944?q=80&w=800&auto=format&fit=crop",
+    "badge": null,
+    "isNew": false,
+    "isSale": true,
+    "isHot": false,
+    "stock": 1,
+    "description": "Experience the best Headphones from Bose. This premium device offers cutting-edge technology and sleek design.",
+    "specs": [
+      {
+        "key": "Warranty",
+        "value": "1 Year Official"
+      },
+      {
+        "key": "Condition",
+        "value": "Brand New"
+      },
+      {
+        "key": "Availability",
+        "value": "In Stock"
+      }
+    ]
+  },
+  {
+    "id": "prod-16",
+    "name": "Baseus Accessories 16",
+    "brand": "Baseus",
+    "category": "Accessories",
+    "price": 24432,
+    "originalPrice": 24432,
+    "discount": 0,
+    "rating": "4.7",
+    "reviewCount": 495,
+    "image": "https://images.unsplash.com/photo-1615526675159-e248c3021d3f?q=80&w=800&auto=format&fit=crop",
+    "badge": null,
+    "isNew": false,
+    "isSale": false,
+    "isHot": false,
+    "stock": 41,
+    "description": "Experience the best Accessories from Baseus. This premium device offers cutting-edge technology and sleek design.",
+    "specs": [
+      {
+        "key": "Warranty",
+        "value": "1 Year Official"
+      },
+      {
+        "key": "Condition",
+        "value": "Brand New"
+      },
+      {
+        "key": "Availability",
+        "value": "In Stock"
+      }
+    ]
+  },
+  {
+    "id": "prod-17",
+    "name": "Apple Mobile 17",
+    "brand": "Apple",
+    "category": "Mobile",
+    "price": 46900,
+    "originalPrice": 67000,
+    "discount": 30,
+    "rating": "3.8",
+    "reviewCount": 309,
+    "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?q=80&w=800&auto=format&fit=crop",
+    "badge": null,
+    "isNew": false,
+    "isSale": true,
+    "isHot": false,
+    "stock": 12,
+    "description": "Experience the best Mobile from Apple. This premium device offers cutting-edge technology and sleek design.",
+    "specs": [
+      {
+        "key": "Warranty",
+        "value": "1 Year Official"
+      },
+      {
+        "key": "Condition",
+        "value": "Brand New"
+      },
+      {
+        "key": "Availability",
+        "value": "In Stock"
+      }
+    ]
+  },
+  {
+    "id": "prod-18",
+    "name": "Sony Headphones 18",
+    "brand": "Sony",
+    "category": "Headphones",
+    "price": 34893,
+    "originalPrice": 34893,
+    "discount": 0,
+    "rating": "3.8",
+    "reviewCount": 261,
+    "image": "https://images.unsplash.com/photo-1583394838336-acd977736f90?q=80&w=800&auto=format&fit=crop",
+    "badge": "New",
+    "isNew": true,
+    "isSale": false,
+    "isHot": true,
+    "stock": 25,
+    "description": "Experience the best Headphones from Sony. This premium device offers cutting-edge technology and sleek design.",
+    "specs": [
+      {
+        "key": "Warranty",
+        "value": "1 Year Official"
+      },
+      {
+        "key": "Condition",
+        "value": "Brand New"
+      },
+      {
+        "key": "Availability",
+        "value": "In Stock"
+      }
+    ]
+  },
+  {
+    "id": "prod-19",
+    "name": "Apple Tablet 19",
+    "brand": "Apple",
+    "category": "Tablet",
+    "price": 48795,
+    "originalPrice": 56738,
+    "discount": 14,
+    "rating": "4.6",
+    "reviewCount": 256,
+    "image": "https://images.unsplash.com/photo-1512499617640-c74ae3a79d37?q=80&w=800&auto=format&fit=crop",
+    "badge": null,
+    "isNew": false,
+    "isSale": true,
+    "isHot": false,
+    "stock": 17,
+    "description": "Experience the best Tablet from Apple. This premium device offers cutting-edge technology and sleek design.",
+    "specs": [
+      {
+        "key": "Warranty",
+        "value": "1 Year Official"
+      },
+      {
+        "key": "Condition",
+        "value": "Brand New"
+      },
+      {
+        "key": "Availability",
+        "value": "In Stock"
+      }
+    ]
+  },
+  {
+    "id": "prod-20",
+    "name": "Dell Laptop 20",
+    "brand": "Dell",
+    "category": "Laptop",
+    "price": 112488,
+    "originalPrice": 130800,
+    "discount": 14,
+    "rating": "3.1",
+    "reviewCount": 212,
+    "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?q=80&w=800&auto=format&fit=crop",
+    "badge": null,
+    "isNew": false,
+    "isSale": true,
+    "isHot": false,
+    "stock": 1,
+    "description": "Experience the best Laptop from Dell. This premium device offers cutting-edge technology and sleek design.",
+    "specs": [
+      {
+        "key": "Warranty",
+        "value": "1 Year Official"
+      },
+      {
+        "key": "Condition",
+        "value": "Brand New"
+      },
+      {
+        "key": "Availability",
+        "value": "In Stock"
+      }
+    ]
+  },
+  {
+    "id": "prod-21",
+    "name": "Lenovo Laptop 21",
+    "brand": "Lenovo",
+    "category": "Laptop",
+    "price": 120996,
+    "originalPrice": 120996,
+    "discount": 0,
+    "rating": "4.4",
+    "reviewCount": 266,
+    "image": "https://images.unsplash.com/photo-1525547719571-a2d4ac8945e2?q=80&w=800&auto=format&fit=crop",
+    "badge": null,
+    "isNew": false,
+    "isSale": false,
+    "isHot": false,
+    "stock": 31,
+    "description": "Experience the best Laptop from Lenovo. This premium device offers cutting-edge technology and sleek design.",
+    "specs": [
+      {
+        "key": "Warranty",
+        "value": "1 Year Official"
+      },
+      {
+        "key": "Condition",
+        "value": "Brand New"
+      },
+      {
+        "key": "Availability",
+        "value": "In Stock"
+      }
+    ]
+  },
+  {
+    "id": "prod-22",
+    "name": "Apple Smart Watch 22",
+    "brand": "Apple",
+    "category": "Smart Watch",
+    "price": 65081,
+    "originalPrice": 73955,
+    "discount": 12,
+    "rating": "3.5",
+    "reviewCount": 243,
+    "image": "https://images.unsplash.com/photo-1508685096489-7aac29bca5b3?q=80&w=800&auto=format&fit=crop",
+    "badge": "Hot",
+    "isNew": false,
+    "isSale": true,
+    "isHot": true,
+    "stock": 15,
+    "description": "Experience the best Smart Watch from Apple. This premium device offers cutting-edge technology and sleek design.",
+    "specs": [
+      {
+        "key": "Warranty",
+        "value": "1 Year Official"
+      },
+      {
+        "key": "Condition",
+        "value": "Brand New"
+      },
+      {
+        "key": "Availability",
+        "value": "In Stock"
+      }
+    ]
+  },
+  {
+    "id": "prod-23",
+    "name": "Anker Accessories 23",
+    "brand": "Anker",
+    "category": "Accessories",
+    "price": 148981,
+    "originalPrice": 175271,
+    "discount": 15,
+    "rating": "3.5",
+    "reviewCount": 117,
+    "image": "https://images.unsplash.com/photo-1625772299848-391b6a87d7b3?q=80&w=800&auto=format&fit=crop",
+    "badge": null,
+    "isNew": false,
+    "isSale": true,
+    "isHot": false,
+    "stock": 0,
+    "description": "Experience the best Accessories from Anker. This premium device offers cutting-edge technology and sleek design.",
+    "specs": [
+      {
+        "key": "Warranty",
+        "value": "1 Year Official"
+      },
+      {
+        "key": "Condition",
+        "value": "Brand New"
+      },
+      {
+        "key": "Availability",
+        "value": "In Stock"
+      }
+    ]
+  },
+  {
+    "id": "prod-24",
+    "name": "Sony Camera 24",
+    "brand": "Sony",
+    "category": "Camera",
+    "price": 79874,
+    "originalPrice": 79874,
+    "discount": 0,
+    "rating": "4.0",
+    "reviewCount": 101,
+    "image": "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?q=80&w=800&auto=format&fit=crop",
+    "badge": null,
+    "isNew": false,
+    "isSale": false,
+    "isHot": false,
+    "stock": 7,
+    "description": "Experience the best Camera from Sony. This premium device offers cutting-edge technology and sleek design.",
+    "specs": [
+      {
+        "key": "Warranty",
+        "value": "1 Year Official"
+      },
+      {
+        "key": "Condition",
+        "value": "Brand New"
+      },
+      {
+        "key": "Availability",
+        "value": "In Stock"
+      }
+    ]
+  },
+  {
+    "id": "prod-25",
+    "name": "Canon Camera 25",
+    "brand": "Canon",
+    "category": "Camera",
+    "price": 78802,
+    "originalPrice": 78802,
+    "discount": 0,
+    "rating": "4.5",
+    "reviewCount": 483,
+    "image": "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?q=80&w=800&auto=format&fit=crop",
+    "badge": "Hot",
+    "isNew": false,
+    "isSale": false,
+    "isHot": true,
+    "stock": 4,
+    "description": "Experience the best Camera from Canon. This premium device offers cutting-edge technology and sleek design.",
+    "specs": [
+      {
+        "key": "Warranty",
+        "value": "1 Year Official"
+      },
+      {
+        "key": "Condition",
+        "value": "Brand New"
+      },
+      {
+        "key": "Availability",
+        "value": "In Stock"
+      }
+    ]
+  },
+  {
+    "id": "prod-26",
+    "name": "Samsung Tablet 26",
+    "brand": "Samsung",
+    "category": "Tablet",
+    "price": 108997,
+    "originalPrice": 108997,
+    "discount": 0,
+    "rating": "4.2",
+    "reviewCount": 26,
+    "image": "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?q=80&w=800&auto=format&fit=crop",
+    "badge": "Hot",
+    "isNew": false,
+    "isSale": false,
+    "isHot": true,
+    "stock": 47,
+    "description": "Experience the best Tablet from Samsung. This premium device offers cutting-edge technology and sleek design.",
+    "specs": [
+      {
+        "key": "Warranty",
+        "value": "1 Year Official"
+      },
+      {
+        "key": "Condition",
+        "value": "Brand New"
+      },
+      {
+        "key": "Availability",
+        "value": "In Stock"
+      }
+    ]
+  },
+  {
+    "id": "prod-27",
+    "name": "Asus Laptop 27",
+    "brand": "Asus",
+    "category": "Laptop",
+    "price": 99135,
+    "originalPrice": 99135,
+    "discount": 0,
+    "rating": "4.9",
+    "reviewCount": 103,
+    "image": "https://images.unsplash.com/photo-1531297484001-80022131f5a1?q=80&w=800&auto=format&fit=crop",
+    "badge": null,
+    "isNew": false,
+    "isSale": false,
+    "isHot": false,
+    "stock": 19,
+    "description": "Experience the best Laptop from Asus. This premium device offers cutting-edge technology and sleek design.",
+    "specs": [
+      {
+        "key": "Warranty",
+        "value": "1 Year Official"
+      },
+      {
+        "key": "Condition",
+        "value": "Brand New"
+      },
+      {
+        "key": "Availability",
+        "value": "In Stock"
+      }
+    ]
+  },
+  {
+    "id": "prod-28",
+    "name": "Realme Mobile 28",
+    "brand": "Realme",
+    "category": "Mobile",
+    "price": 89163,
+    "originalPrice": 106146,
+    "discount": 16,
+    "rating": "4.9",
+    "reviewCount": 26,
+    "image": "https://images.unsplash.com/photo-1598327105666-5b89351aff97?q=80&w=800&auto=format&fit=crop",
+    "badge": null,
+    "isNew": false,
+    "isSale": true,
+    "isHot": false,
+    "stock": 23,
+    "description": "Experience the best Mobile from Realme. This premium device offers cutting-edge technology and sleek design.",
+    "specs": [
+      {
+        "key": "Warranty",
+        "value": "1 Year Official"
+      },
+      {
+        "key": "Condition",
+        "value": "Brand New"
+      },
+      {
+        "key": "Availability",
+        "value": "In Stock"
+      }
+    ]
+  },
+  {
+    "id": "prod-29",
+    "name": "Canon Camera 29",
+    "brand": "Canon",
+    "category": "Camera",
+    "price": 117937,
+    "originalPrice": 117937,
+    "discount": 0,
+    "rating": "4.5",
+    "reviewCount": 196,
+    "image": "https://images.unsplash.com/photo-1526170315873-3a561629963d?q=80&w=800&auto=format&fit=crop",
+    "badge": "Hot",
+    "isNew": false,
+    "isSale": false,
+    "isHot": true,
+    "stock": 6,
+    "description": "Experience the best Camera from Canon. This premium device offers cutting-edge technology and sleek design.",
+    "specs": [
+      {
+        "key": "Warranty",
+        "value": "1 Year Official"
+      },
+      {
+        "key": "Condition",
+        "value": "Brand New"
+      },
+      {
+        "key": "Availability",
+        "value": "In Stock"
+      }
+    ]
+  },
+  {
+    "id": "prod-30",
+    "name": "Samsung Tablet 30",
+    "brand": "Samsung",
+    "category": "Tablet",
+    "price": 61723,
+    "originalPrice": 61723,
+    "discount": 0,
+    "rating": "3.2",
+    "reviewCount": 251,
+    "image": "https://images.unsplash.com/photo-1585790050230-5dd28404ccb9?q=80&w=800&auto=format&fit=crop",
+    "badge": null,
+    "isNew": false,
+    "isSale": false,
+    "isHot": false,
+    "stock": 48,
+    "description": "Experience the best Tablet from Samsung. This premium device offers cutting-edge technology and sleek design.",
+    "specs": [
+      {
+        "key": "Warranty",
+        "value": "1 Year Official"
+      },
+      {
+        "key": "Condition",
+        "value": "Brand New"
+      },
+      {
+        "key": "Availability",
+        "value": "In Stock"
+      }
+    ]
+  },
+  {
+    "id": "prod-31",
+    "name": "Xiaomi Tablet 31",
+    "brand": "Xiaomi",
+    "category": "Tablet",
+    "price": 60158,
+    "originalPrice": 89788,
+    "discount": 33,
+    "rating": "3.1",
+    "reviewCount": 349,
+    "image": "https://images.unsplash.com/photo-1561154483-a93bdad3c81e?q=80&w=800&auto=format&fit=crop",
+    "badge": null,
+    "isNew": false,
+    "isSale": true,
+    "isHot": false,
+    "stock": 27,
+    "description": "Experience the best Tablet from Xiaomi. This premium device offers cutting-edge technology and sleek design.",
+    "specs": [
+      {
+        "key": "Warranty",
+        "value": "1 Year Official"
+      },
+      {
+        "key": "Condition",
+        "value": "Brand New"
+      },
+      {
+        "key": "Availability",
+        "value": "In Stock"
+      }
+    ]
+  },
+  {
+    "id": "prod-32",
+    "name": "Fujifilm Camera 32",
+    "brand": "Fujifilm",
+    "category": "Camera",
+    "price": 119543,
+    "originalPrice": 119543,
+    "discount": 0,
+    "rating": "3.7",
+    "reviewCount": 379,
+    "image": "https://images.unsplash.com/photo-1495707902641-75cac588d2e9?q=80&w=800&auto=format&fit=crop",
+    "badge": null,
+    "isNew": false,
+    "isSale": false,
+    "isHot": false,
+    "stock": 26,
+    "description": "Experience the best Camera from Fujifilm. This premium device offers cutting-edge technology and sleek design.",
+    "specs": [
+      {
+        "key": "Warranty",
+        "value": "1 Year Official"
+      },
+      {
+        "key": "Condition",
+        "value": "Brand New"
+      },
+      {
+        "key": "Availability",
+        "value": "In Stock"
+      }
+    ]
+  },
+  {
+    "id": "prod-33",
+    "name": "Bose Headphones 33",
+    "brand": "Bose",
+    "category": "Headphones",
+    "price": 124780,
+    "originalPrice": 150337,
+    "discount": 17,
+    "rating": "3.3",
+    "reviewCount": 348,
+    "image": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?q=80&w=800&auto=format&fit=crop",
+    "badge": null,
+    "isNew": false,
+    "isSale": true,
+    "isHot": false,
+    "stock": 38,
+    "description": "Experience the best Headphones from Bose. This premium device offers cutting-edge technology and sleek design.",
+    "specs": [
+      {
+        "key": "Warranty",
+        "value": "1 Year Official"
+      },
+      {
+        "key": "Condition",
+        "value": "Brand New"
+      },
+      {
+        "key": "Availability",
+        "value": "In Stock"
+      }
+    ]
+  },
+  {
+    "id": "prod-34",
+    "name": "Xiaomi Mobile 34",
+    "brand": "Xiaomi",
+    "category": "Mobile",
+    "price": 137920,
+    "originalPrice": 162258,
+    "discount": 15,
+    "rating": "3.8",
+    "reviewCount": 298,
+    "image": "https://images.unsplash.com/photo-1592890288564-76628a30a657?q=80&w=800&auto=format&fit=crop",
+    "badge": null,
+    "isNew": false,
+    "isSale": true,
+    "isHot": false,
+    "stock": 18,
+    "description": "Experience the best Mobile from Xiaomi. This premium device offers cutting-edge technology and sleek design.",
+    "specs": [
+      {
+        "key": "Warranty",
+        "value": "1 Year Official"
+      },
+      {
+        "key": "Condition",
+        "value": "Brand New"
+      },
+      {
+        "key": "Availability",
+        "value": "In Stock"
+      }
+    ]
+  },
+  {
+    "id": "prod-35",
+    "name": "Samsung Smart Watch 35",
+    "brand": "Samsung",
+    "category": "Smart Watch",
+    "price": 56918,
+    "originalPrice": 61867,
+    "discount": 8,
+    "rating": "3.6",
+    "reviewCount": 198,
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?q=80&w=800&auto=format&fit=crop",
+    "badge": null,
+    "isNew": false,
+    "isSale": true,
+    "isHot": false,
+    "stock": 39,
+    "description": "Experience the best Smart Watch from Samsung. This premium device offers cutting-edge technology and sleek design.",
+    "specs": [
+      {
+        "key": "Warranty",
+        "value": "1 Year Official"
+      },
+      {
+        "key": "Condition",
+        "value": "Brand New"
+      },
+      {
+        "key": "Availability",
+        "value": "In Stock"
+      }
+    ]
+  },
+  {
+    "id": "prod-36",
+    "name": "Baseus Accessories 36",
+    "brand": "Baseus",
+    "category": "Accessories",
+    "price": 45820,
+    "originalPrice": 45820,
+    "discount": 0,
+    "rating": "3.5",
+    "reviewCount": 37,
+    "image": "https://images.unsplash.com/photo-1611186871391-b557555ca70a?q=80&w=800&auto=format&fit=crop",
+    "badge": null,
+    "isNew": false,
+    "isSale": false,
+    "isHot": false,
+    "stock": 6,
+    "description": "Experience the best Accessories from Baseus. This premium device offers cutting-edge technology and sleek design.",
+    "specs": [
+      {
+        "key": "Warranty",
+        "value": "1 Year Official"
+      },
+      {
+        "key": "Condition",
+        "value": "Brand New"
+      },
+      {
+        "key": "Availability",
+        "value": "In Stock"
+      }
+    ]
+  },
+  {
+    "id": "prod-37",
+    "name": "Sony Headphones 37",
+    "brand": "Sony",
+    "category": "Headphones",
+    "price": 72081,
+    "originalPrice": 72081,
+    "discount": 0,
+    "rating": "4.2",
+    "reviewCount": 112,
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?q=80&w=800&auto=format&fit=crop",
+    "badge": "New",
+    "isNew": true,
+    "isSale": false,
+    "isHot": false,
+    "stock": 8,
+    "description": "Experience the best Headphones from Sony. This premium device offers cutting-edge technology and sleek design.",
+    "specs": [
+      {
+        "key": "Warranty",
+        "value": "1 Year Official"
+      },
+      {
+        "key": "Condition",
+        "value": "Brand New"
+      },
+      {
+        "key": "Availability",
+        "value": "In Stock"
+      }
+    ]
+  },
+  {
+    "id": "prod-38",
+    "name": "Nikon Camera 38",
+    "brand": "Nikon",
+    "category": "Camera",
+    "price": 28102,
+    "originalPrice": 28102,
+    "discount": 0,
+    "rating": "4.8",
+    "reviewCount": 322,
+    "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?q=80&w=800&auto=format&fit=crop",
+    "badge": null,
+    "isNew": false,
+    "isSale": false,
+    "isHot": false,
+    "stock": 8,
+    "description": "Experience the best Camera from Nikon. This premium device offers cutting-edge technology and sleek design.",
+    "specs": [
+      {
+        "key": "Warranty",
+        "value": "1 Year Official"
+      },
+      {
+        "key": "Condition",
+        "value": "Brand New"
+      },
+      {
+        "key": "Availability",
+        "value": "In Stock"
+      }
+    ]
+  },
+  {
+    "id": "prod-39",
+    "name": "Apple Headphones 39",
+    "brand": "Apple",
+    "category": "Headphones",
+    "price": 56979,
+    "originalPrice": 56979,
+    "discount": 0,
+    "rating": "4.3",
+    "reviewCount": 210,
+    "image": "https://images.unsplash.com/photo-1546435770-a3e426fb472b?q=80&w=800&auto=format&fit=crop",
+    "badge": null,
+    "isNew": false,
+    "isSale": false,
+    "isHot": false,
+    "stock": 27,
+    "description": "Experience the best Headphones from Apple. This premium device offers cutting-edge technology and sleek design.",
+    "specs": [
+      {
+        "key": "Warranty",
+        "value": "1 Year Official"
+      },
+      {
+        "key": "Condition",
+        "value": "Brand New"
+      },
+      {
+        "key": "Availability",
+        "value": "In Stock"
+      }
+    ]
+  },
+  {
+    "id": "prod-40",
+    "name": "Logitech Gaming 40",
+    "brand": "Logitech",
+    "category": "Gaming",
+    "price": 71638,
+    "originalPrice": 71638,
+    "discount": 0,
+    "rating": "4.1",
+    "reviewCount": 425,
+    "image": "https://images.unsplash.com/photo-1605906302474-f60df494de3b?q=80&w=800&auto=format&fit=crop",
+    "badge": "New",
+    "isNew": true,
+    "isSale": false,
+    "isHot": true,
+    "stock": 6,
+    "description": "Experience the best Gaming from Logitech. This premium device offers cutting-edge technology and sleek design.",
+    "specs": [
+      {
+        "key": "Warranty",
+        "value": "1 Year Official"
+      },
+      {
+        "key": "Condition",
+        "value": "Brand New"
+      },
+      {
+        "key": "Availability",
+        "value": "In Stock"
+      }
+    ]
+  },
+  {
+    "id": "prod-41",
+    "name": "OnePlus Mobile 41",
+    "brand": "OnePlus",
+    "category": "Mobile",
+    "price": 76959,
+    "originalPrice": 76959,
+    "discount": 0,
+    "rating": "4.2",
+    "reviewCount": 101,
+    "image": "https://images.unsplash.com/photo-1616348436168-de43ad0db179?q=80&w=800&auto=format&fit=crop",
+    "badge": null,
+    "isNew": false,
+    "isSale": false,
+    "isHot": false,
+    "stock": 44,
+    "description": "Experience the best Mobile from OnePlus. This premium device offers cutting-edge technology and sleek design.",
+    "specs": [
+      {
+        "key": "Warranty",
+        "value": "1 Year Official"
+      },
+      {
+        "key": "Condition",
+        "value": "Brand New"
+      },
+      {
+        "key": "Availability",
+        "value": "In Stock"
+      }
+    ]
+  },
+  {
+    "id": "prod-42",
+    "name": "Asus Laptop 42",
+    "brand": "Asus",
+    "category": "Laptop",
+    "price": 131439,
+    "originalPrice": 182554,
+    "discount": 28,
+    "rating": "4.6",
+    "reviewCount": 276,
+    "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=800&auto=format&fit=crop",
+    "badge": "New",
+    "isNew": true,
+    "isSale": true,
+    "isHot": false,
+    "stock": 16,
+    "description": "Experience the best Laptop from Asus. This premium device offers cutting-edge technology and sleek design.",
+    "specs": [
+      {
+        "key": "Warranty",
+        "value": "1 Year Official"
+      },
+      {
+        "key": "Condition",
+        "value": "Brand New"
+      },
+      {
+        "key": "Availability",
+        "value": "In Stock"
+      }
+    ]
+  },
+  {
+    "id": "prod-43",
+    "name": "Bose Headphones 43",
+    "brand": "Bose",
+    "category": "Headphones",
+    "price": 84396,
+    "originalPrice": 118867,
+    "discount": 29,
+    "rating": "4.9",
+    "reviewCount": 109,
+    "image": "https://images.unsplash.com/photo-1484704849700-f032a568e944?q=80&w=800&auto=format&fit=crop",
+    "badge": null,
+    "isNew": false,
+    "isSale": true,
+    "isHot": false,
+    "stock": 15,
+    "description": "Experience the best Headphones from Bose. This premium device offers cutting-edge technology and sleek design.",
+    "specs": [
+      {
+        "key": "Warranty",
+        "value": "1 Year Official"
+      },
+      {
+        "key": "Condition",
+        "value": "Brand New"
+      },
+      {
+        "key": "Availability",
+        "value": "In Stock"
+      }
+    ]
+  },
+  {
+    "id": "prod-44",
+    "name": "Apple Tablet 44",
+    "brand": "Apple",
+    "category": "Tablet",
+    "price": 67181,
+    "originalPrice": 67181,
+    "discount": 0,
+    "rating": "4.9",
+    "reviewCount": 23,
+    "image": "https://images.unsplash.com/photo-1589739900243-4b52cd9b104e?q=80&w=800&auto=format&fit=crop",
+    "badge": null,
+    "isNew": false,
+    "isSale": false,
+    "isHot": false,
+    "stock": 16,
+    "description": "Experience the best Tablet from Apple. This premium device offers cutting-edge technology and sleek design.",
+    "specs": [
+      {
+        "key": "Warranty",
+        "value": "1 Year Official"
+      },
+      {
+        "key": "Condition",
+        "value": "Brand New"
+      },
+      {
+        "key": "Availability",
+        "value": "In Stock"
+      }
+    ]
+  },
+  {
+    "id": "prod-45",
+    "name": "Vivo Mobile 45",
+    "brand": "Vivo",
+    "category": "Mobile",
+    "price": 53248,
+    "originalPrice": 71956,
+    "discount": 26,
+    "rating": "3.7",
+    "reviewCount": 92,
+    "image": "https://images.unsplash.com/photo-1580910051074-3eb694886505?q=80&w=800&auto=format&fit=crop",
+    "badge": null,
+    "isNew": false,
+    "isSale": true,
+    "isHot": false,
+    "stock": 41,
+    "description": "Experience the best Mobile from Vivo. This premium device offers cutting-edge technology and sleek design.",
+    "specs": [
+      {
+        "key": "Warranty",
+        "value": "1 Year Official"
+      },
+      {
+        "key": "Condition",
+        "value": "Brand New"
+      },
+      {
+        "key": "Availability",
+        "value": "In Stock"
+      }
+    ]
+  },
+  {
+    "id": "prod-46",
+    "name": "Canon Camera 46",
+    "brand": "Canon",
+    "category": "Camera",
+    "price": 22699,
+    "originalPrice": 22699,
+    "discount": 0,
+    "rating": "4.5",
+    "reviewCount": 276,
+    "image": "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?q=80&w=800&auto=format&fit=crop",
+    "badge": "Hot",
+    "isNew": false,
+    "isSale": false,
+    "isHot": true,
+    "stock": 3,
+    "description": "Experience the best Camera from Canon. This premium device offers cutting-edge technology and sleek design.",
+    "specs": [
+      {
+        "key": "Warranty",
+        "value": "1 Year Official"
+      },
+      {
+        "key": "Condition",
+        "value": "Brand New"
+      },
+      {
+        "key": "Availability",
+        "value": "In Stock"
+      }
+    ]
+  },
+  {
+    "id": "prod-47",
+    "name": "Xiaomi Tablet 47",
+    "brand": "Xiaomi",
+    "category": "Tablet",
+    "price": 130334,
+    "originalPrice": 130334,
+    "discount": 0,
+    "rating": "4.7",
+    "reviewCount": 246,
+    "image": "https://images.unsplash.com/photo-1512499617640-c74ae3a79d37?q=80&w=800&auto=format&fit=crop",
+    "badge": null,
+    "isNew": false,
+    "isSale": false,
+    "isHot": false,
+    "stock": 0,
+    "description": "Experience the best Tablet from Xiaomi. This premium device offers cutting-edge technology and sleek design.",
+    "specs": [
+      {
+        "key": "Warranty",
+        "value": "1 Year Official"
+      },
+      {
+        "key": "Condition",
+        "value": "Brand New"
+      },
+      {
+        "key": "Availability",
+        "value": "In Stock"
+      }
+    ]
+  },
+  {
+    "id": "prod-48",
+    "name": "Nikon Camera 48",
+    "brand": "Nikon",
+    "category": "Camera",
+    "price": 72015,
+    "originalPrice": 83738,
+    "discount": 14,
+    "rating": "4.1",
+    "reviewCount": 368,
+    "image": "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?q=80&w=800&auto=format&fit=crop",
+    "badge": null,
+    "isNew": false,
+    "isSale": true,
+    "isHot": false,
+    "stock": 36,
+    "description": "Experience the best Camera from Nikon. This premium device offers cutting-edge technology and sleek design.",
+    "specs": [
+      {
+        "key": "Warranty",
+        "value": "1 Year Official"
+      },
+      {
+        "key": "Condition",
+        "value": "Brand New"
+      },
+      {
+        "key": "Availability",
+        "value": "In Stock"
+      }
+    ]
+  },
+  {
+    "id": "prod-49",
+    "name": "Canon Camera 49",
+    "brand": "Canon",
+    "category": "Camera",
+    "price": 106595,
+    "originalPrice": 106595,
+    "discount": 0,
+    "rating": "4.2",
+    "reviewCount": 391,
+    "image": "https://images.unsplash.com/photo-1526170315873-3a561629963d?q=80&w=800&auto=format&fit=crop",
+    "badge": null,
+    "isNew": false,
+    "isSale": false,
+    "isHot": false,
+    "stock": 26,
+    "description": "Experience the best Camera from Canon. This premium device offers cutting-edge technology and sleek design.",
+    "specs": [
+      {
+        "key": "Warranty",
+        "value": "1 Year Official"
+      },
+      {
+        "key": "Condition",
+        "value": "Brand New"
+      },
+      {
+        "key": "Availability",
+        "value": "In Stock"
+      }
+    ]
+  },
+  {
+    "id": "prod-50",
+    "name": "Apple Laptop 50",
+    "brand": "Apple",
+    "category": "Laptop",
+    "price": 44714,
+    "originalPrice": 44714,
+    "discount": 0,
+    "rating": "4.3",
+    "reviewCount": 29,
+    "image": "https://images.unsplash.com/photo-1537498425277-c283d32ef9db?q=80&w=800&auto=format&fit=crop",
+    "badge": null,
+    "isNew": false,
+    "isSale": false,
+    "isHot": false,
+    "stock": 12,
+    "description": "Experience the best Laptop from Apple. This premium device offers cutting-edge technology and sleek design.",
+    "specs": [
+      {
+        "key": "Warranty",
+        "value": "1 Year Official"
+      },
+      {
+        "key": "Condition",
+        "value": "Brand New"
+      },
+      {
+        "key": "Availability",
+        "value": "In Stock"
+      }
+    ]
+  },
+  {
+    "id": "prod-51",
+    "name": "Razer Gaming 51",
+    "brand": "Razer",
+    "category": "Gaming",
+    "price": 8283,
+    "originalPrice": 9203,
+    "discount": 10,
+    "rating": "4.0",
+    "reviewCount": 140,
+    "image": "https://images.unsplash.com/photo-1542751371-adc38448a05e?q=80&w=800&auto=format&fit=crop",
+    "badge": null,
+    "isNew": false,
+    "isSale": true,
+    "isHot": false,
+    "stock": 9,
+    "description": "Experience the best Gaming from Razer. This premium device offers cutting-edge technology and sleek design.",
+    "specs": [
+      {
+        "key": "Warranty",
+        "value": "1 Year Official"
+      },
+      {
+        "key": "Condition",
+        "value": "Brand New"
+      },
+      {
+        "key": "Availability",
+        "value": "In Stock"
+      }
+    ]
+  },
+  {
+    "id": "prod-52",
+    "name": "Sony Camera 52",
+    "brand": "Sony",
+    "category": "Camera",
+    "price": 133944,
+    "originalPrice": 133944,
+    "discount": 0,
+    "rating": "3.9",
+    "reviewCount": 189,
+    "image": "https://images.unsplash.com/photo-1495707902641-75cac588d2e9?q=80&w=800&auto=format&fit=crop",
+    "badge": "New",
+    "isNew": true,
+    "isSale": false,
+    "isHot": false,
+    "stock": 35,
+    "description": "Experience the best Camera from Sony. This premium device offers cutting-edge technology and sleek design.",
+    "specs": [
+      {
+        "key": "Warranty",
+        "value": "1 Year Official"
+      },
+      {
+        "key": "Condition",
+        "value": "Brand New"
+      },
+      {
+        "key": "Availability",
+        "value": "In Stock"
+      }
+    ]
+  },
+  {
+    "id": "prod-53",
+    "name": "Lenovo Laptop 53",
+    "brand": "Lenovo",
+    "category": "Laptop",
+    "price": 35715,
+    "originalPrice": 51021,
+    "discount": 30,
+    "rating": "4.8",
+    "reviewCount": 226,
+    "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?q=80&w=800&auto=format&fit=crop",
+    "badge": "Hot",
+    "isNew": false,
+    "isSale": true,
+    "isHot": true,
+    "stock": 22,
+    "description": "Experience the best Laptop from Lenovo. This premium device offers cutting-edge technology and sleek design.",
+    "specs": [
+      {
+        "key": "Warranty",
+        "value": "1 Year Official"
+      },
+      {
+        "key": "Condition",
+        "value": "Brand New"
+      },
+      {
+        "key": "Availability",
+        "value": "In Stock"
+      }
+    ]
+  },
+  {
+    "id": "prod-54",
+    "name": "Apple Headphones 54",
+    "brand": "Apple",
+    "category": "Headphones",
+    "price": 13957,
+    "originalPrice": 21146,
+    "discount": 34,
+    "rating": "4.3",
+    "reviewCount": 335,
+    "image": "https://images.unsplash.com/photo-1583394838336-acd977736f90?q=80&w=800&auto=format&fit=crop",
+    "badge": null,
+    "isNew": false,
+    "isSale": true,
+    "isHot": false,
+    "stock": 46,
+    "description": "Experience the best Headphones from Apple. This premium device offers cutting-edge technology and sleek design.",
+    "specs": [
+      {
+        "key": "Warranty",
+        "value": "1 Year Official"
+      },
+      {
+        "key": "Condition",
+        "value": "Brand New"
+      },
+      {
+        "key": "Availability",
+        "value": "In Stock"
+      }
+    ]
+  },
+  {
+    "id": "prod-55",
+    "name": "Amazfit Smart Watch 55",
+    "brand": "Amazfit",
+    "category": "Smart Watch",
+    "price": 69388,
+    "originalPrice": 84619,
+    "discount": 18,
+    "rating": "3.7",
+    "reviewCount": 201,
+    "image": "https://images.unsplash.com/photo-1434493907317-a46b5bc7346b?q=80&w=800&auto=format&fit=crop",
+    "badge": null,
+    "isNew": false,
+    "isSale": true,
+    "isHot": false,
+    "stock": 38,
+    "description": "Experience the best Smart Watch from Amazfit. This premium device offers cutting-edge technology and sleek design.",
+    "specs": [
+      {
+        "key": "Warranty",
+        "value": "1 Year Official"
+      },
+      {
+        "key": "Condition",
+        "value": "Brand New"
+      },
+      {
+        "key": "Availability",
+        "value": "In Stock"
+      }
+    ]
+  },
+  {
+    "id": "prod-56",
+    "name": "Asus Laptop 56",
+    "brand": "Asus",
+    "category": "Laptop",
+    "price": 70208,
+    "originalPrice": 70208,
+    "discount": 0,
+    "rating": "4.1",
+    "reviewCount": 498,
+    "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?q=80&w=800&auto=format&fit=crop",
+    "badge": null,
+    "isNew": false,
+    "isSale": false,
+    "isHot": false,
+    "stock": 21,
+    "description": "Experience the best Laptop from Asus. This premium device offers cutting-edge technology and sleek design.",
+    "specs": [
+      {
+        "key": "Warranty",
+        "value": "1 Year Official"
+      },
+      {
+        "key": "Condition",
+        "value": "Brand New"
+      },
+      {
+        "key": "Availability",
+        "value": "In Stock"
+      }
+    ]
+  },
+  {
+    "id": "prod-57",
+    "name": "Razer Gaming 57",
+    "brand": "Razer",
+    "category": "Gaming",
+    "price": 43046,
+    "originalPrice": 45793,
+    "discount": 6,
+    "rating": "3.5",
+    "reviewCount": 461,
+    "image": "https://images.unsplash.com/photo-1592155931584-901ac15763e3?q=80&w=800&auto=format&fit=crop",
+    "badge": null,
+    "isNew": false,
+    "isSale": true,
+    "isHot": false,
+    "stock": 0,
+    "description": "Experience the best Gaming from Razer. This premium device offers cutting-edge technology and sleek design.",
+    "specs": [
+      {
+        "key": "Warranty",
+        "value": "1 Year Official"
+      },
+      {
+        "key": "Condition",
+        "value": "Brand New"
+      },
+      {
+        "key": "Availability",
+        "value": "In Stock"
+      }
+    ]
+  },
+  {
+    "id": "prod-58",
+    "name": "Bose Headphones 58",
+    "brand": "Bose",
+    "category": "Headphones",
+    "price": 44757,
+    "originalPrice": 44757,
+    "discount": 0,
+    "rating": "3.5",
+    "reviewCount": 491,
+    "image": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?q=80&w=800&auto=format&fit=crop",
+    "badge": null,
+    "isNew": false,
+    "isSale": false,
+    "isHot": false,
+    "stock": 0,
+    "description": "Experience the best Headphones from Bose. This premium device offers cutting-edge technology and sleek design.",
+    "specs": [
+      {
+        "key": "Warranty",
+        "value": "1 Year Official"
+      },
+      {
+        "key": "Condition",
+        "value": "Brand New"
+      },
+      {
+        "key": "Availability",
+        "value": "In Stock"
+      }
+    ]
+  },
+  {
+    "id": "prod-59",
+    "name": "Xiaomi Tablet 59",
+    "brand": "Xiaomi",
+    "category": "Tablet",
+    "price": 43875,
+    "originalPrice": 64522,
+    "discount": 32,
+    "rating": "4.7",
+    "reviewCount": 366,
+    "image": "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?q=80&w=800&auto=format&fit=crop",
+    "badge": null,
+    "isNew": false,
+    "isSale": true,
+    "isHot": false,
+    "stock": 3,
+    "description": "Experience the best Tablet from Xiaomi. This premium device offers cutting-edge technology and sleek design.",
+    "specs": [
+      {
+        "key": "Warranty",
+        "value": "1 Year Official"
+      },
+      {
+        "key": "Condition",
+        "value": "Brand New"
+      },
+      {
+        "key": "Availability",
+        "value": "In Stock"
+      }
+    ]
+  },
+  {
+    "id": "prod-60",
+    "name": "Canon Camera 60",
+    "brand": "Canon",
+    "category": "Camera",
+    "price": 78158,
+    "originalPrice": 118421,
+    "discount": 34,
+    "rating": "3.8",
+    "reviewCount": 484,
+    "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?q=80&w=800&auto=format&fit=crop",
+    "badge": null,
+    "isNew": false,
+    "isSale": true,
+    "isHot": false,
+    "stock": 43,
+    "description": "Experience the best Camera from Canon. This premium device offers cutting-edge technology and sleek design.",
+    "specs": [
+      {
+        "key": "Warranty",
+        "value": "1 Year Official"
+      },
+      {
+        "key": "Condition",
+        "value": "Brand New"
+      },
+      {
+        "key": "Availability",
+        "value": "In Stock"
+      }
+    ]
+  }
+]
