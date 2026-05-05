@@ -1,75 +1,82 @@
 "use client";
 
-import React from 'react';
-import Link from 'next/link';
-import { usePathname } from 'next/navigation';
-import { 
-  LayoutDashboard, 
-  Package, 
-  ShoppingCart, 
-  Users, 
-  Settings, 
-  BarChart3, 
-  LogOut,
-  ChevronRight
-} from 'lucide-react';
+import Link from "next/link";
+import { ChevronRight } from "lucide-react";
+import { usePathname } from "next/navigation";
 
-const menuItems = [
-  { icon: LayoutDashboard, label: 'Dashboard', href: '/admin' },
-  { icon: Package, label: 'Products', href: '/admin/products' },
-  { icon: ShoppingCart, label: 'Orders', href: '/admin/orders' },
-  { icon: Users, label: 'Customers', href: '/admin/customers' },
-  { icon: BarChart3, label: 'Reports', href: '/admin/reports' },
-  { icon: Settings, label: 'Settings', href: '/admin/settings' },
-];
+import { adminMenuItems } from "@/components/admin/admin-config";
 
-const AdminSidebar = () => {
+export default function AdminSidebar({
+  onNavigate,
+}: {
+  onNavigate?: () => void;
+}) {
   const pathname = usePathname();
 
   return (
-    <aside className="w-64 h-screen bg-white border-r border-border fixed left-0 top-0 z-40 flex flex-col">
-      <div className="p-6">
-        <Link href="/" className="flex items-center gap-2">
-          <div className="w-8 h-8 rounded-full bg-primary flex items-center justify-center">
-            <span className="text-white font-bold text-xl">O</span>
+    <aside className="h-screen w-72 border-r border-slate-100 bg-white dark:border-slate-800 dark:bg-slate-900">
+      <div className="flex h-full flex-col px-6 py-8">
+        <div className="mb-16 flex items-center gap-4">
+          <div className="flex h-12 w-12 items-center justify-center rounded-[1.5rem] bg-slate-900 text-2xl font-black text-white shadow-2xl dark:bg-white dark:text-slate-900">
+            O
           </div>
-          <h1 className="text-xl font-heading font-extrabold text-dark tracking-tighter">
-            Admin <span className="text-primary">Panel</span>
-          </h1>
-        </Link>
-      </div>
+          <div>
+            <h1 className="text-2xl font-black italic leading-none tracking-tighter">
+              ORANGE
+            </h1>
+            <div className="mt-1 flex items-center gap-1.5">
+              <span className="h-2 w-2 animate-pulse rounded-full bg-orange-600" />
+              <p className="text-[10px] font-black uppercase tracking-[3px] text-slate-400">
+                COMMERCE
+              </p>
+            </div>
+          </div>
+        </div>
 
-      <nav className="flex-grow px-4 space-y-2 mt-4">
-        {menuItems.map((item) => {
-          const isActive = pathname === item.href;
-          return (
-            <Link
-              key={item.href}
-              href={item.href}
-              className={`flex items-center justify-between p-3 rounded-xl transition-all duration-200 group ${
-                isActive 
-                  ? 'bg-primary text-white shadow-lg shadow-primary/20' 
-                  : 'text-gray hover:bg-primary-light hover:text-primary'
-              }`}
-            >
-              <div className="flex items-center gap-3">
-                <item.icon size={20} className={isActive ? 'text-white' : 'group-hover:text-primary'} />
-                <span className="font-bold text-sm tracking-tight">{item.label}</span>
+        <nav className="flex-1 space-y-2">
+          {adminMenuItems.map((item) => {
+            const isActive = pathname === item.href;
+
+            return (
+              <Link
+                key={item.href}
+                href={item.href}
+                onClick={onNavigate}
+                className={`group flex w-full items-center justify-between rounded-2xl px-5 py-4 text-xs font-black uppercase tracking-widest transition-all ${
+                  isActive
+                    ? "scale-[1.02] bg-slate-900 text-white shadow-2xl dark:bg-white dark:text-slate-900"
+                    : "text-slate-400 hover:bg-slate-50 hover:text-slate-900 dark:hover:bg-slate-800 dark:hover:text-white"
+                }`}
+              >
+                <div className="flex items-center gap-4">
+                  <item.icon
+                    size={20}
+                    className={isActive ? "" : "transition-transform group-hover:scale-110"}
+                  />
+                  {item.label}
+                </div>
+                {isActive ? <ChevronRight size={16} /> : null}
+              </Link>
+            );
+          })}
+        </nav>
+
+        <div className="mt-auto cursor-pointer">
+          <div className="rounded-3xl border border-transparent bg-slate-50 p-4 transition-all hover:border-orange-200 dark:bg-slate-800">
+            <div className="flex items-center gap-4">
+              <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-orange-100 font-black text-orange-600">
+                AU
               </div>
-              {isActive && <ChevronRight size={16} />}
-            </Link>
-          );
-        })}
-      </nav>
-
-      <div className="p-4 border-t border-border">
-        <button className="w-full flex items-center gap-3 p-3 text-gray hover:text-red-500 hover:bg-red-50 rounded-xl transition-all transition-colors duration-200 font-bold text-sm">
-          <LogOut size={20} />
-          Logout
-        </button>
+              <div className="overflow-hidden">
+                <p className="truncate text-sm font-black">Admin User</p>
+                <p className="text-[10px] font-bold uppercase tracking-wider text-slate-400">
+                  Root Access
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </aside>
   );
-};
-
-export default AdminSidebar;
+}

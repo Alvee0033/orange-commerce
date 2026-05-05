@@ -1,173 +1,178 @@
 "use client";
 
-import React from 'react';
-import { 
-  BarChart3, 
-  TrendingUp, 
-  ArrowUpRight, 
-  ArrowDownRight,
-  Download,
-  Calendar,
-  PieChart as PieChartIcon,
-  LineChart as LineChartIcon,
-  Filter
-} from 'lucide-react';
-import { Button } from '@/components/ui/button';
-import { motion } from 'framer-motion';
+import { ArrowUpRight, Globe, Smartphone, Users, Zap } from "lucide-react";
 
-const AdminReports = () => {
+import { AdminBadge, AdminCard } from "@/components/admin/admin-primitives";
+
+export default function AdminReportsPage() {
   return (
-    <div className="space-y-8 animate-in fade-in duration-500">
-      <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
+    <div className="space-y-6 animate-in fade-in duration-700">
+      <div className="flex items-center justify-between">
         <div>
-          <h1 className="text-3xl font-heading font-extrabold text-dark tracking-tight">
-            Analytics & <span className="text-primary text-xl">Reports</span>
-          </h1>
-          <p className="text-gray text-sm font-medium mt-1">Deep dive into your shop's performance and growth trends.</p>
+          <h2 className="text-3xl font-black tracking-tight">Intelligence</h2>
+          <p className="text-sm text-slate-500">Advanced store performance overview</p>
         </div>
-        <div className="flex gap-2">
-          <Button variant="outline" className="h-11 border-border font-bold text-gray uppercase tracking-wider text-[10px] rounded-xl px-6">
-            <Calendar size={16} className="mr-2" /> This Month
-          </Button>
-          <Button className="bg-primary hover:bg-primary-dark font-bold shadow-lg shadow-primary/20 h-11 px-8 rounded-xl uppercase tracking-wider text-xs">
-            <Download size={16} className="mr-2" /> Export PDF
-          </Button>
-        </div>
+        <button className="flex items-center gap-2 rounded-2xl bg-slate-900 px-5 py-3 text-xs font-black uppercase tracking-widest text-white shadow-xl transition-all hover:scale-105 dark:bg-white dark:text-slate-900">
+          <Zap size={16} />
+          Refresh Snapshot
+        </button>
       </div>
 
-      {/* Overview Cards */}
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-        {[
-          { label: 'Yearly Revenue', value: '৳5,450,230', change: '+24.5%', isPositive: true },
-          { label: 'Monthly Profit', value: '৳458,000', change: '+12.2%', isPositive: true },
-          { label: 'Customer LTV', value: '৳12,650', change: '-3.1%', isPositive: false },
-        ].map((stat, i) => (
-          <div key={i} className="bg-white p-8 rounded-3xl border border-border shadow-sm relative overflow-hidden group">
-            <div className="relative z-10 flex justify-between items-start">
+      <div className="grid grid-cols-1 gap-6 lg:grid-cols-2">
+        <AdminCard className="group relative overflow-hidden p-8">
+          <div className="pointer-events-none absolute -right-20 -top-20 h-72 w-72 rounded-full bg-orange-50 blur-3xl transition-all group-hover:bg-orange-100 dark:bg-orange-900/10 dark:group-hover:bg-orange-900/20" />
+          <div className="relative z-10">
+            <div className="mb-10 flex items-start justify-between">
               <div>
-                <p className="text-[10px] text-gray uppercase font-black tracking-[0.2em] mb-2">{stat.label}</p>
-                <h3 className="text-3xl font-price font-extrabold text-dark mb-2">{stat.value}</h3>
-                <div className={`flex items-center gap-1 text-xs font-bold ${stat.isPositive ? 'text-green-600' : 'text-red-500'}`}>
-                  {stat.change}
-                  {stat.isPositive ? <ArrowUpRight size={14} /> : <ArrowDownRight size={14} />}
-                  <span className="text-gray/50 ml-1 font-medium">vs last period</span>
-                </div>
+                <h3 className="text-2xl font-black tracking-tighter">Performance Mix</h3>
+                <p className="mt-1 text-xs font-bold uppercase tracking-widest text-slate-500">
+                  Revenue Allocation
+                </p>
               </div>
-              <div className={`p-3 rounded-2xl bg-muted/30 ${stat.isPositive ? 'text-green-600' : 'text-red-500'}`}>
-                {i === 0 ? <TrendingUp size={24} /> : i === 1 ? <LineChartIcon size={24} /> : <PieChartIcon size={24} />}
+              <div className="relative overflow-hidden rounded-2xl border border-slate-100 bg-white p-3 shadow-sm dark:border-slate-700 dark:bg-slate-800">
+                <Zap size={20} className="relative z-10 text-orange-500" />
+                <div className="absolute inset-0 opacity-0 transition-opacity group-hover:bg-orange-50 group-hover:opacity-100 dark:group-hover:bg-orange-500/10" />
               </div>
             </div>
-            <div className={`absolute bottom-0 left-0 h-1 bg-gradient-to-r ${stat.isPositive ? 'from-green-500 to-emerald-400' : 'from-red-500 to-orange-400'} w-full opacity-30 group-hover:opacity-100 transition-opacity`}></div>
-          </div>
-        ))}
-      </div>
 
-      <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
-        {/* Sales Performance (Animated Bar Chart Simulation) */}
-        <div className="bg-white p-8 rounded-3xl border border-border shadow-sm">
-          <div className="flex items-center justify-between mb-8">
-            <h3 className="text-lg font-bold text-dark flex items-center gap-2">
-              <BarChart3 size={20} className="text-primary" /> Sales Performance
-            </h3>
-            <Button variant="ghost" size="icon" className="text-gray hover:text-dark">
-              <Filter size={18} />
-            </Button>
-          </div>
-          
-          <div className="h-[250px] flex items-end justify-between gap-4 px-2">
-            {[40, 70, 55, 90, 65, 85, 45, 75, 95, 60, 80, 50].map((height, i) => (
-              <div key={i} className="flex-grow flex flex-col items-center gap-2 group">
-                <div className="relative w-full h-full flex items-end justify-center">
-                  <motion.div 
-                    initial={{ height: 0 }}
-                    animate={{ height: `${height}%` }}
-                    transition={{ duration: 1, delay: i * 0.05, ease: "easeOut" }}
-                    className={`w-full max-w-[20px] rounded-t-lg bg-gradient-to-t from-primary/80 to-primary group-hover:from-primary group-hover:to-orange-400 transition-all cursor-pointer relative`}
-                  >
-                    <div className="absolute -top-10 left-1/2 -translate-x-1/2 bg-dark text-white text-[10px] font-bold px-2 py-1 rounded opacity-0 group-hover:opacity-100 transition-opacity">
-                      {Math.round(height * 4.5)}k
-                    </div>
-                  </motion.div>
-                </div>
-                <span className="text-[10px] font-bold text-gray uppercase tracking-tighter">
-                  {['J','F','M','A','M','J','J','A','S','O','N','D'][i]}
-                </span>
-              </div>
-            ))}
-          </div>
-        </div>
-
-        {/* Customer Segments (Animated Pie Simulation) */}
-        <div className="bg-white p-8 rounded-3xl border border-border shadow-sm">
-          <div className="flex items-center justify-between mb-8">
-            <h3 className="text-lg font-bold text-dark flex items-center gap-2">
-              <PieChartIcon size={20} className="text-blue-500" /> Audience Segmentation
-            </h3>
-            <div className="flex gap-2">
-              <div className="flex items-center gap-1.5">
-                <div className="w-2 h-2 rounded-full bg-primary"></div>
-                <span className="text-[10px] font-bold text-gray uppercase">New</span>
-              </div>
-              <div className="flex items-center gap-1.5">
-                <div className="w-2 h-2 rounded-full bg-blue-500"></div>
-                <span className="text-[10px] font-bold text-gray uppercase">Returning</span>
-              </div>
-            </div>
-          </div>
-
-          <div className="flex items-center justify-center p-4">
-             <div className="relative w-48 h-48">
-                {/* Simulated Pie with pure CSS for simplicity + beauty */}
-                <div className="absolute inset-0 rounded-full border-[16px] border-muted"></div>
-                <svg className="w-full h-full transform -rotate-90">
-                  <motion.circle
-                    cx="96"
-                    cy="96"
-                    r="80"
-                    stroke="currentColor"
-                    strokeWidth="16"
-                    fill="transparent"
-                    strokeDasharray="502"
-                    initial={{ strokeDashoffset: 502 }}
-                    animate={{ strokeDashoffset: 150 }}
-                    transition={{ duration: 1.5, ease: "easeInOut" }}
-                    className="text-primary"
-                  />
-                  <motion.circle
-                    cx="96"
-                    cy="96"
-                    r="80"
-                    stroke="currentColor"
-                    strokeWidth="16"
-                    fill="transparent"
-                    strokeDasharray="502"
-                    initial={{ strokeDashoffset: 502 }}
-                    animate={{ strokeDashoffset: 352 }}
-                    transition={{ duration: 1.5, ease: "easeInOut", delay: 0.2 }}
-                    className="text-blue-500"
-                  />
+            <div className="flex w-full flex-col items-center gap-8 2xl:flex-row">
+              <div className="relative flex h-48 w-48 flex-shrink-0 items-center justify-center drop-shadow-xl transition-all xl:h-56 xl:w-56">
+                <svg viewBox="0 0 200 200" className="h-full w-full -rotate-90">
+                  <defs>
+                    <linearGradient id="costGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stopColor="#f97316" />
+                      <stop offset="100%" stopColor="#ea580c" />
+                    </linearGradient>
+                  </defs>
+                  <circle cx="100" cy="100" r="84" fill="none" className="stroke-slate-100 dark:stroke-slate-800" strokeWidth="12" />
+                  <circle cx="100" cy="100" r="84" fill="none" className="stroke-slate-900 dark:stroke-white" strokeWidth="12" strokeLinecap="round" strokeDasharray="528" strokeDashoffset={528 * (1 - 0.74)} />
+                  <circle cx="100" cy="100" r="68" fill="none" className="stroke-slate-100 dark:stroke-slate-800" strokeWidth="12" />
+                  <circle cx="100" cy="100" r="68" fill="none" stroke="url(#costGrad)" strokeWidth="12" strokeLinecap="round" strokeDasharray="427" strokeDashoffset={427 * (1 - 0.22)} />
+                  <circle cx="100" cy="100" r="52" fill="none" className="stroke-slate-100 dark:stroke-slate-800" strokeWidth="12" />
+                  <circle cx="100" cy="100" r="52" fill="none" className="stroke-slate-300 dark:stroke-slate-600" strokeWidth="12" strokeLinecap="round" strokeDasharray="327" strokeDashoffset={327 * (1 - 0.04)} />
                 </svg>
-                <div className="absolute inset-0 flex flex-col items-center justify-center">
-                  <span className="text-2xl font-black text-dark">72%</span>
-                  <span className="text-[10px] text-gray uppercase font-bold">Loyalty</span>
+                <div className="absolute inset-0 flex items-center justify-center">
+                  <div className="z-10 flex h-[84px] w-[84px] flex-col items-center justify-center rounded-full border border-slate-100 bg-white shadow-lg transition-transform group-hover:scale-110 dark:border-slate-800 dark:bg-slate-900">
+                    <p className="text-xl font-black leading-none text-slate-900 dark:text-white">74%</p>
+                    <p className="mt-1 text-[8px] font-black uppercase tracking-widest text-slate-400">
+                      Margin
+                    </p>
+                  </div>
                 </div>
-             </div>
-          </div>
+              </div>
 
-          <div className="mt-8 grid grid-cols-2 gap-4">
-            <div className="p-4 rounded-2xl bg-primary-light border border-primary/10">
-              <p className="text-[10px] text-primary uppercase font-bold mb-1">Top Marketing Source</p>
-              <h4 className="text-sm font-black text-dark">Facebook Ads (42%)</h4>
-            </div>
-            <div className="p-4 rounded-2xl bg-blue-50 border border-blue-100">
-              <p className="text-[10px] text-blue-500 uppercase font-bold mb-1">Conversion Rate</p>
-              <h4 className="text-sm font-black text-dark">4.85% (+0.5%)</h4>
+              <div className="w-full flex-1 space-y-5">
+                {[
+                  { label: "Net Profit", val: "$38.1k", perc: "74%", color: "bg-slate-900 dark:bg-white" },
+                  { label: "Operating Cost", val: "$12.2k", perc: "22%", color: "bg-orange-500" },
+                  { label: "Unallocated", val: "$2.1k", perc: "4%", color: "bg-slate-300 dark:bg-slate-600" },
+                ].map((item) => (
+                  <div key={item.label}>
+                    <div className="mb-2 flex items-end justify-between gap-4">
+                      <div className="flex items-center gap-3">
+                        <div className={`h-4 w-4 flex-shrink-0 rounded-[6px] shadow-sm ${item.color}`} />
+                        <span className="whitespace-nowrap text-sm font-bold text-slate-600 dark:text-slate-300">
+                          {item.label}
+                        </span>
+                      </div>
+                      <div className="text-right">
+                        <span className="block text-lg font-black leading-none">{item.val}</span>
+                        <span className="mt-1 hidden text-[10px] font-black uppercase tracking-widest text-slate-400 sm:block">
+                          {item.perc} of Total
+                        </span>
+                      </div>
+                    </div>
+                    <div className="h-2 w-full overflow-hidden rounded-full bg-slate-100 dark:bg-slate-800">
+                      <div className={`h-full rounded-full ${item.color}`} style={{ width: item.perc }} />
+                    </div>
+                  </div>
+                ))}
+              </div>
             </div>
           </div>
+        </AdminCard>
+
+        <div className="grid grid-cols-1 gap-6">
+          <AdminCard className="flex items-center justify-between p-8">
+            <div>
+              <p className="mb-1 text-[10px] font-black uppercase tracking-widest text-slate-400">
+                Customer LTV
+              </p>
+              <h4 className="text-4xl font-black tracking-tighter">$1,240.00</h4>
+              <div className="mt-2 flex items-center gap-2 text-xs font-black text-emerald-600">
+                <ArrowUpRight size={14} />
+                +22% this quarter
+              </div>
+            </div>
+            <div className="rounded-3xl bg-emerald-50 p-4 text-emerald-600 dark:bg-emerald-900/20">
+              <Users size={32} />
+            </div>
+          </AdminCard>
+
+          <AdminCard className="grid grid-cols-2 gap-8 p-8">
+            <div>
+              <p className="mb-1 text-[10px] font-black uppercase tracking-widest text-slate-400">
+                Bounce Rate
+              </p>
+              <h4 className="text-3xl font-black tracking-tighter">24.8%</h4>
+              <AdminBadge variant="success">Optimal</AdminBadge>
+            </div>
+            <div>
+              <p className="mb-1 text-[10px] font-black uppercase tracking-widest text-slate-400">
+                Conversion
+              </p>
+              <h4 className="text-3xl font-black tracking-tighter">4.2%</h4>
+              <AdminBadge variant="primary">High</AdminBadge>
+            </div>
+          </AdminCard>
+
+          <AdminCard className="p-6">
+            <h4 className="mb-4 flex items-center gap-2 font-black tracking-tight">
+              <Globe size={18} className="text-orange-500" />
+              Regional Velocity
+            </h4>
+            <div className="space-y-4">
+              {[
+                { region: "North America", count: "1.2k", perc: 60 },
+                { region: "Europe", count: "420", perc: 25 },
+                { region: "Asia", count: "150", perc: 10 },
+                { region: "Others", count: "80", perc: 5 },
+              ].map((item) => (
+                <div key={item.region} className="flex items-center gap-4">
+                  <span className="w-24 truncate text-sm font-medium">{item.region}</span>
+                  <div className="h-1.5 flex-1 rounded-full bg-slate-100 dark:bg-slate-800">
+                    <div className="h-full rounded-full bg-orange-500" style={{ width: `${item.perc}%` }} />
+                  </div>
+                  <span className="w-12 text-right text-sm font-bold">{item.count}</span>
+                </div>
+              ))}
+            </div>
+          </AdminCard>
+
+          <AdminCard className="p-6">
+            <h4 className="mb-4 flex items-center gap-2 font-black tracking-tight">
+              <Smartphone size={18} className="text-orange-500" />
+              Device Split
+            </h4>
+            <div className="space-y-6 pt-2">
+              <div className="flex items-center justify-around">
+                <div className="text-center">
+                  <div className="text-2xl font-black text-orange-600">82%</div>
+                  <div className="text-[10px] font-black text-slate-400">MOBILE</div>
+                </div>
+                <div className="h-10 w-px bg-slate-200 dark:bg-slate-700" />
+                <div className="text-center">
+                  <div className="text-2xl font-black text-slate-400">18%</div>
+                  <div className="text-[10px] font-black text-slate-400">DESKTOP</div>
+                </div>
+              </div>
+              <p className="text-center text-xs italic leading-relaxed text-slate-500">
+                Mobile sessions are carrying the bulk of conversion activity this cycle.
+              </p>
+            </div>
+          </AdminCard>
         </div>
       </div>
     </div>
   );
-};
-
-export default AdminReports;
+}

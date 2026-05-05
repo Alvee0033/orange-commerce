@@ -90,19 +90,19 @@ const FlashSaleSection = () => {
       <div className="container mx-auto px-4">
         <div className="rounded-[2rem] bg-[linear-gradient(120deg,#151515_0%,#23170f_50%,#4a260c_100%)] px-6 py-8 shadow-[0_24px_70px_rgba(34,22,12,0.16)] md:px-8">
           <div className="flex flex-col gap-8 xl:flex-row xl:items-center xl:justify-between">
-            <div className="flex flex-col gap-5 sm:flex-row sm:items-center">
-              <div className="flex h-20 w-20 items-center justify-center rounded-[1.75rem] bg-[linear-gradient(180deg,#ff8a1c_0%,#ff6b00_100%)] shadow-[0_18px_40px_rgba(255,107,0,0.3)]">
-                <Zap className="h-10 w-10 fill-white text-white" />
+            <div className="flex flex-col gap-6 sm:flex-row sm:items-center">
+              <div className="flex h-16 w-16 md:h-20 md:w-20 items-center justify-center rounded-2xl md:rounded-[1.75rem] bg-[linear-gradient(180deg,#ff8a1c_0%,#ff6b00_100%)] shadow-[0_18px_40px_rgba(255,107,0,0.3)]">
+                <Zap className="h-8 w-8 md:h-10 md:w-10 fill-white text-white" />
               </div>
 
               <div>
-                <p className="text-[11px] font-bold uppercase tracking-[0.32em] text-primary/80">
+                <p className="text-[10px] md:text-[11px] font-bold uppercase tracking-[0.32em] text-primary/80">
                   Daily special
                 </p>
-                <h2 className="mt-2 text-4xl font-black tracking-[-0.05em] text-white md:text-5xl">
+                <h2 className="mt-1 md:mt-2 text-3xl font-black tracking-[-0.05em] text-white md:text-5xl">
                   Flash Sale
                 </h2>
-                <p className="mt-3 max-w-xl text-sm leading-6 text-white/70 md:text-base">
+                <p className="mt-2 md:mt-3 max-w-xl text-xs md:text-base leading-relaxed text-white/70">
                   Today&apos;s fastest-moving deals across phones, laptops, and must-have tech.
                 </p>
               </div>

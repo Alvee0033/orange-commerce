@@ -1,22 +1,17 @@
 "use client";
 
-import { motion, AnimatePresence } from "framer-motion";
+import type { ReactNode } from "react";
 import { usePathname } from "next/navigation";
 
-export default function PageTransition({ children }: { children: React.ReactNode }) {
+export default function PageTransition({ children }: { children: ReactNode }) {
   const pathname = usePathname();
 
   return (
-    <AnimatePresence mode="wait">
-      <motion.div
-        key={pathname}
-        initial={{ opacity: 0, y: 10 }}
-        animate={{ opacity: 1, y: 0 }}
-        exit={{ opacity: 0, y: -10 }}
-        transition={{ duration: 0.3, ease: "easeOut" }}
-      >
-        {children}
-      </motion.div>
-    </AnimatePresence>
+    <div
+      key={pathname}
+      className="animate-in fade-in slide-in-from-bottom-2 duration-500"
+    >
+      {children}
+    </div>
   );
 }

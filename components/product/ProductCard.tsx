@@ -107,12 +107,12 @@ const ProductCard = ({ product }: ProductProps) => {
       {/* Badges Container */}
       <div className="absolute top-3 left-3 flex flex-col gap-1.5 z-30">
         {product.isNew && (
-          <div className="px-2 py-0.5 bg-dark/90 backdrop-blur-md text-white text-[8px] font-black tracking-widest rounded-full border border-white/10 shadow-lg">
+          <div className="px-2.5 py-0.5 bg-dark/95 backdrop-blur-md text-white text-[9px] font-black tracking-widest rounded-full border border-white/10 shadow-lg">
             NEW
           </div>
         )}
         {product.isHot && (
-          <div className="px-2 py-0.5 bg-primary text-white text-[8px] font-black tracking-widest rounded-full shadow-lg">
+          <div className="px-2.5 py-0.5 bg-primary text-white text-[9px] font-black tracking-widest rounded-full shadow-lg">
             HOT
           </div>
         )}

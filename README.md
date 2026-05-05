@@ -1,4 +1,4 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+This is a [Next.js](https://nextjs.org) ecommerce project for Orange Commerce.
 
 ## Getting Started
 
@@ -18,7 +18,77 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 
 You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Gemini CLI UI/UX Workflow
+
+This repo now includes a lightweight Gemini CLI integration for UI/UX review and design iteration.
+The wrapper defaults to `gemini-3.1-pro-preview`.
+
+### 1. Install Gemini CLI
+
+Use the official package:
+
+```bash
+npm install -g @google/gemini-cli
+```
+
+Or run it without a global install:
+
+```bash
+npx @google/gemini-cli
+```
+
+### 2. Authenticate
+
+Choose one of these official options:
+
+```bash
+gemini
+```
+
+Then sign in with Google in the browser flow, or export an API key first:
+
+```bash
+export GEMINI_API_KEY="your_api_key"
+```
+
+### 3. Run the repo-aware UI commands
+
+Interactive mode in the project root:
+
+```bash
+npm run gemini
+```
+
+Audit the frontend UI/UX:
+
+```bash
+npm run gemini:ui:audit
+```
+
+Get a homepage redesign plan:
+
+```bash
+npm run gemini:ui:home
+```
+
+Polish a component or page with extra context:
+
+```bash
+npm run gemini:ui:polish -- "Focus on app/page.tsx hero and product sections"
+```
+
+### 4. Repo context Gemini will use
+
+- `GEMINI.md` gives Gemini CLI project-specific UI/UX instructions.
+- `prompts/gemini-ui/` contains reusable review and redesign prompts.
+- `scripts/gemini-ui.sh` wraps the CLI so the commands always run from this repo root.
+- `GEMINI_MODEL` can override the default model when needed.
+
+### Notes
+
+- The CLI is configured as a design workflow helper, not an automatic editor.
+- Review suggestions before applying them to the codebase.
+- The prompt files are safe to customize as the visual direction evolves.
 
 ## Learn More
 

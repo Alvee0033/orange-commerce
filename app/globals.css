@@ -117,3 +117,24 @@
     @apply font-sans;
   }
 }
+
+@layer components {
+  .admin-shell {
+    background:
+      radial-gradient(circle at top left, rgba(255, 107, 0, 0.08), transparent 28%),
+      radial-gradient(circle at top right, rgba(249, 115, 22, 0.08), transparent 24%),
+      linear-gradient(180deg, #fff8f3 0%, #fffdfb 18%, #f8f8f7 100%);
+  }
+
+  .admin-panel {
+    @apply rounded-[28px] border border-white/80 bg-white/88 shadow-[0_20px_70px_-34px_rgba(26,26,26,0.26)] backdrop-blur-md;
+  }
+
+  .admin-soft-panel {
+    @apply rounded-[24px] border border-border/70 bg-white/72 backdrop-blur-sm;
+  }
+
+  .admin-eyebrow {
+    @apply text-[11px] font-black uppercase tracking-[0.26em] text-primary/80;
+  }
+}

@@ -46,25 +46,25 @@ const CategoryIconStrip = () => {
           </Link>
         </div>
 
-        {/* Grid Layout: Rearranges itself based on screen size */}
-        <div className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-5 lg:grid-cols-10 gap-4 md:gap-6">
+        {/* Scrollable Layout on Mobile, Grid on Desktop */}
+        <div className="flex overflow-x-auto no-scrollbar gap-4 md:grid md:grid-cols-5 lg:grid-cols-10 md:gap-6 pb-4 md:pb-0">
           {categories.map((cat) => {
             const IconComponent = iconMap[cat.icon] || Smartphone;
             return (
               <Link
                 key={cat.id}
                 href={`/products?category=${cat.id}`}
-                className="group flex flex-col items-center gap-2"
+                className="group flex flex-col items-center gap-2 min-w-[70px] md:min-w-0"
               >
                 <div className="relative">
                   {/* Subtle Glow Effect on Hover */}
                   <div className="absolute inset-0 bg-primary/20 rounded-2xl blur-xl opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
                   
                   {/* Icon Container - Simplified */}
-                  <div className="relative w-16 h-16 md:w-20 md:h-20 rounded-2xl bg-orange-50/50 border border-primary/5 flex items-center justify-center transition-all duration-300 group-hover:bg-white group-hover:border-primary/20 group-hover:shadow-[0_0_20px_rgba(255,107,0,0.15)]">
+                  <div className="relative w-14 h-14 md:w-20 md:h-20 rounded-2xl bg-orange-50/50 border border-primary/5 flex items-center justify-center transition-all duration-300 group-hover:bg-white group-hover:border-primary/20 group-hover:shadow-[0_0_20px_rgba(255,107,0,0.15)] active:scale-95">
                     <IconComponent 
-                      size={28} 
-                      className="text-primary" 
+                      size={24} 
+                      className="text-primary md:w-[28px] md:h-[28px]" 
                       strokeWidth={2}
                     />
                   </div>

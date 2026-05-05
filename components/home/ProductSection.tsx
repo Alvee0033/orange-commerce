@@ -24,9 +24,12 @@ const ProductSection = ({ title, items, tabs, viewAllLink }: ProductSectionProps
     <section className="py-12 bg-white">
       <div className="container mx-auto px-4">
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-6 mb-8">
-          <h2 className="text-2xl md:text-3xl font-heading font-extrabold text-dark border-l-4 border-primary pl-4 tracking-tight">
-            {title}
-          </h2>
+          <div className="relative">
+            <h2 className="text-3xl md:text-5xl font-heading font-black text-dark tracking-tighter leading-none">
+              {title}
+            </h2>
+            <div className="absolute -bottom-3 left-0 w-12 h-1 bg-primary rounded-full md:w-20" />
+          </div>
           
           {tabs && (
             <div className="flex items-center gap-2 overflow-x-auto no-scrollbar pb-2 md:pb-0">

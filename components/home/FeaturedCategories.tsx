@@ -67,12 +67,16 @@ const FeaturedCategories = () => {
           </Link>
         </div>
 
-        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 md:gap-6 auto-rows-[180px] md:auto-rows-[220px]">
+        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 md:gap-6 auto-rows-[160px] md:auto-rows-[220px]">
           {categories.map((cat) => (
             <Link
               key={cat.id}
               href={`/products?category=${cat.id}`}
-              className={`group relative overflow-hidden rounded-3xl ${cat.bg} ${cat.span} transition-all duration-500 hover:shadow-2xl hover:shadow-primary/10`}
+              className={`group relative overflow-hidden rounded-3xl ${cat.bg} ${
+                cat.id === 'mobile' ? 'col-span-2 row-span-2 md:col-span-1' : 
+                cat.id === 'laptop' ? 'col-span-2 md:col-span-2' : 
+                'col-span-1'
+              } transition-all duration-500 hover:shadow-2xl hover:shadow-primary/10`}
             >
               <div className={`absolute top-6 left-6 z-10 ${cat.textColor}`}>
                 <h3 className="text-xl md:text-2xl font-black uppercase tracking-tighter leading-none mb-1">
