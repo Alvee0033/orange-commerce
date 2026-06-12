@@ -2,6 +2,7 @@
 
 import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
+import { routes } from '@/lib/routes';
 import { usePathname } from 'next/navigation';
 import { Home, Search, ShoppingCart, User, Heart, LayoutGrid } from 'lucide-react';
 import { useCartStore } from '@/store/cartStore';
@@ -22,24 +23,24 @@ const BottomNav = () => {
   const isActive = (path: string) => pathname === path;
 
   return (
-    <div className="md:hidden fixed bottom-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-xl border-t border-primary/10 px-4 pb-safe pt-2 shadow-[0_-5px_20px_rgba(0,0,0,0.05)]">
+    <div className="md:hidden fixed bottom-0 left-0 right-0 z-50 bg-white border-t border-zinc-200 px-4 pb-safe pt-2 shadow-[0_-5px_20px_rgba(0,0,0,0.05)]">
       <div className="flex items-center justify-between max-w-lg mx-auto">
         <Link 
-          href="/" 
-          className={`flex flex-col items-center gap-1 p-2 transition-colors ${isActive('/') ? 'text-primary' : 'text-gray-500'}`}
+          href={routes.home} 
+          className={`flex flex-col items-center gap-1 p-2 transition-colors ${isActive(routes.home) ? 'text-primary' : 'text-gray-500'}`}
         >
           <div className="relative">
-            <Home size={22} strokeWidth={isActive('/') ? 2.5 : 2} />
-            {isActive('/') && <div className="absolute -bottom-1 left-1/2 -translate-x-1/2 w-1 h-1 rounded-full bg-primary" />}
+            <Home size={22} strokeWidth={isActive(routes.home) ? 2.5 : 2} />
+            {isActive(routes.home) && <div className="absolute -bottom-1 left-1/2 -translate-x-1/2 w-1 h-1 rounded-full bg-primary" />}
           </div>
           <span className="text-[10px] font-bold uppercase tracking-wider">Home</span>
         </Link>
 
         <Link 
-          href="/products" 
-          className={`flex flex-col items-center gap-1 p-2 transition-colors ${isActive('/products') ? 'text-primary' : 'text-gray-500'}`}
+          href={routes.products} 
+          className={`flex flex-col items-center gap-1 p-2 transition-colors ${isActive(routes.products) ? 'text-primary' : 'text-gray-500'}`}
         >
-          <LayoutGrid size={22} strokeWidth={isActive('/products') ? 2.5 : 2} />
+          <LayoutGrid size={22} strokeWidth={isActive(routes.products) ? 2.5 : 2} />
           <span className="text-[10px] font-bold uppercase tracking-wider">Catalog</span>
         </Link>
 
@@ -65,11 +66,11 @@ const BottomNav = () => {
         </div>
 
         <Link 
-          href="/wishlist" 
-          className={`flex flex-col items-center gap-1 p-2 transition-colors ${isActive('/wishlist') ? 'text-primary' : 'text-gray-500'}`}
+          href={routes.wishlist} 
+          className={`flex flex-col items-center gap-1 p-2 transition-colors ${isActive(routes.wishlist) ? 'text-primary' : 'text-gray-500'}`}
         >
           <div className="relative">
-            <Heart size={22} strokeWidth={isActive('/wishlist') ? 2.5 : 2} />
+            <Heart size={22} strokeWidth={isActive(routes.wishlist) ? 2.5 : 2} />
             {mounted && wishlistCount > 0 && (
               <span className="absolute -top-1 -right-1 bg-primary text-white text-[8px] font-bold rounded-full w-4 h-4 flex items-center justify-center border border-white">
                 {wishlistCount}
@@ -80,10 +81,10 @@ const BottomNav = () => {
         </Link>
 
         <Link 
-          href="/account" 
-          className={`flex flex-col items-center gap-1 p-2 transition-colors ${isActive('/account') ? 'text-primary' : 'text-gray-500'}`}
+          href={routes.account} 
+          className={`flex flex-col items-center gap-1 p-2 transition-colors ${isActive(routes.account) ? 'text-primary' : 'text-gray-500'}`}
         >
-          <User size={22} strokeWidth={isActive('/account') ? 2.5 : 2} />
+          <User size={22} strokeWidth={isActive(routes.account) ? 2.5 : 2} />
           <span className="text-[10px] font-bold uppercase tracking-wider">Profile</span>
         </Link>
       </div>

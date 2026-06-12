@@ -2,6 +2,7 @@
 
 import React from 'react';
 import Link from 'next/link';
+import { routeBuilders, routes } from '@/lib/routes';
 import Image from 'next/image';
 import { motion } from 'framer-motion';
 import { 
@@ -57,7 +58,7 @@ const MyOrdersPage = () => {
             <h3 className="text-xl font-bold text-dark mb-2">No orders yet</h3>
             <p className="text-gray mb-8 max-w-sm mx-auto">Looks like you haven't placed any orders yet. Start shopping to see them here!</p>
             <Button asChild className="bg-primary hover:bg-primary-dark rounded-xl px-8 h-12 font-bold">
-              <Link href="/products">Explore Products</Link>
+              <Link href={routes.products}>Explore Products</Link>
             </Button>
           </div>
         ) : (
@@ -93,7 +94,7 @@ const MyOrdersPage = () => {
                         {status.label}
                       </Badge>
                       <Link 
-                        href={`/track-order?id=${order.id}`}
+                        href={routeBuilders.trackOrderById(order.id)}
                         className="p-2 rounded-xl bg-white border text-gray hover:text-primary hover:border-primary transition-all shadow-sm"
                         title="Track Order"
                       >
@@ -134,7 +135,7 @@ const MyOrdersPage = () => {
                         <p className="text-xs font-bold text-gray uppercase tracking-widest text-right">Total Amount</p>
                         <p className="text-2xl font-price font-black text-primary">৳{order.totalAmount.toLocaleString()}</p>
                         <Button variant="ghost" asChild className="p-0 h-auto hover:bg-transparent text-primary font-bold group">
-                           <Link href={`/orders/${order.id}`} className="flex items-center gap-1 group-hover:gap-2 transition-all">
+                           <Link href={routeBuilders.orderDetail(order.id)} className="flex items-center gap-1 group-hover:gap-2 transition-all">
                              View Details <ChevronRight size={14} />
                            </Link>
                         </Button>

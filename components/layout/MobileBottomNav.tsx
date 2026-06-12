@@ -2,6 +2,7 @@
 
 import React from 'react';
 import Link from 'next/link';
+import { routeBuilders, routes } from '@/lib/routes';
 import { usePathname } from 'next/navigation';
 import { 
   Home, 
@@ -20,14 +21,14 @@ import MiniCartDrawer from './MiniCartDrawer';
 import { motion, AnimatePresence } from 'framer-motion';
 
 const categories = [
-  { name: 'Mobile', href: '/products?category=mobile' },
-  { name: 'Laptop', href: '/products?category=laptop' },
-  { name: 'Tablet', href: '/products?category=tablet' },
-  { name: 'Smart Watch', href: '/products?category=smart-watch' },
-  { name: 'Headphones', href: '/products?category=headphones' },
-  { name: 'Camera', href: '/products?category=camera' },
-  { name: 'Gaming', href: '/products?category=gaming' },
-  { name: 'Accessories', href: '/products?category=accessories' },
+  { name: 'Mobile', href: routeBuilders.productsByCategory('mobile') },
+  { name: 'Laptop', href: routeBuilders.productsByCategory('laptop') },
+  { name: 'Tablet', href: routeBuilders.productsByCategory('tablet') },
+  { name: 'Smart Watch', href: routeBuilders.productsByCategory('smart-watch') },
+  { name: 'Headphones', href: routeBuilders.productsByCategory('headphones') },
+  { name: 'Camera', href: routeBuilders.productsByCategory('camera') },
+  { name: 'Gaming', href: routeBuilders.productsByCategory('gaming') },
+  { name: 'Accessories', href: routeBuilders.productsByCategory('accessories') },
 ];
 
 const MobileBottomNav = () => {
@@ -36,18 +37,18 @@ const MobileBottomNav = () => {
   const [isSearchOpen, setIsSearchOpen] = React.useState(false);
 
   const navItems = [
-    { label: 'Home', icon: Home, href: '/' },
+    { label: 'Home', icon: Home, href: routes.home },
     { label: 'Categories', icon: LayoutGrid, type: 'sheet' },
     { label: 'Search', icon: Search, type: 'search' },
     { label: 'Cart', icon: ShoppingCart, type: 'cart', count: cartCount },
-    { label: 'Account', icon: User, href: '/account' },
+    { label: 'Account', icon: User, href: routes.account },
   ];
 
   return (
     <>
       {/* Bottom Nav Bar */}
       <div className="md:hidden fixed bottom-6 inset-x-4 z-50">
-        <div className="bg-white/80 backdrop-blur-xl border border-white/20 shadow-[0_-10px_40px_rgba(0,0,0,0.05)] rounded-[2rem] px-4 py-3 flex items-center justify-between">
+        <div className="bg-white border border-zinc-200/80 shadow-[0_10px_40px_rgba(0,0,0,0.08)] rounded-[2rem] px-4 py-3 flex items-center justify-between">
           {navItems.map((item) => {
             const isActive = pathname === item.href;
             

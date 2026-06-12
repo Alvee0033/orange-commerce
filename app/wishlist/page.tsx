@@ -1,81 +1,103 @@
 "use client";
 
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import Link from 'next/link';
-import { Heart, ShoppingBag, ArrowLeft, Trash2, ShoppingCart } from 'lucide-react';
+import { Heart, ArrowLeft } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { useWishlistStore } from '@/store/wishlistStore';
-import { useCartStore } from '@/store/cartStore';
-import { toast } from 'sonner';
-import Image from 'next/image';
+import ProductCard from '@/components/product/ProductCard';
+import productsData from "@/data/products.json";
+
+interface SpecItem {
+  key: string;
+  value: string;
+}
+
+interface ProductType {
+  id: string;
+  name: string;
+  brand: string;
+  category: string;
+  price: number;
+  originalPrice: number;
+  discount: number;
+  rating: string;
+  reviewCount: number;
+  image: string;
+  badge: string | null;
+  isNew: boolean;
+  isSale: boolean;
+  isHot: boolean;
+  description?: string;
+  specs?: SpecItem[];
+}
 
 const WishlistPage = () => {
-  const { items, toggleItem } = useWishlistStore();
-  const addItem = useCartStore(state => state.addItem);
+  const { items } = useWishlistStore();
+  const [mounted, setMounted] = useState(false);
 
-  const handleMoveToCart = (item: any) => {
-    addItem({
-      ...item,
-      quantity: 1
-    });
-    toggleItem(item); // Remove from wishlist
-    toast.success("Moved to cart!");
-  };
+  useEffect(() => {
+    setMounted(true);
+  }, []);
+
+  if (!mounted) {
+    return null;
+  }
+
+  // Look up full product objects from raw wishlist items
+  const wishlistProducts: ProductType[] = items.map((item) => {
+    const matched = productsData.find((p) => p.id === item.id);
+    if (matched) {
+      return matched as ProductType;
+    }
+    return {
+      id: item.id,
+      name: item.name,
+      price: item.price,
+      image: item.image,
+      brand: "Premium",
+      category: "Gadgets",
+      originalPrice: item.price,
+      discount: 0,
+      rating: "4.8",
+      reviewCount: 42,
+      badge: null,
+      isNew: false,
+      isSale: false,
+      isHot: false,
+      description: "High-quality tech product in your wishlist."
+    };
+  });
 
   return (
-    <div className="bg-gray-50 min-h-screen py-12">
-      <div className="container mx-auto px-4">
-        <div className="flex items-center gap-4 mb-10">
-          <Link href="/products" className="w-10 h-10 rounded-full bg-white shadow-sm flex items-center justify-center text-gray hover:text-primary transition-all">
-            <ArrowLeft size={20} />
+    <div className="bg-gray-50 min-h-screen py-8">
+      <div className="container mx-auto px-4 max-w-7xl">
+        {/* Compact Header */}
+        <div className="flex items-center gap-3 mb-6">
+          <Link href="/products" className="w-8 h-8 rounded-full bg-white shadow-sm flex items-center justify-center text-zinc-500 hover:text-primary border border-zinc-100 transition-all">
+            <ArrowLeft size={16} />
           </Link>
-          <h1 className="text-3xl font-heading font-extrabold text-dark tracking-tight">
+          <h1 className="text-xl font-black text-zinc-900 tracking-tight">
             My <span className="text-primary">Wishlist</span>
+            <span className="text-xs text-zinc-400 font-bold ml-2">({items.length} items)</span>
           </h1>
         </div>
 
         {items.length === 0 ? (
-          <div className="bg-white rounded-2xl p-20 text-center shadow-sm border">
-            <div className="w-24 h-24 bg-primary-light rounded-full flex items-center justify-center mx-auto mb-8">
-              <Heart className="w-12 h-12 text-primary opacity-50" />
+          <div className="bg-white rounded-2xl p-12 text-center shadow-sm border border-zinc-150 max-w-md mx-auto my-12">
+            <div className="w-14 h-14 bg-orange-50 rounded-2xl flex items-center justify-center mx-auto mb-4 border border-orange-100">
+              <Heart className="w-7 h-7 text-primary opacity-80" />
             </div>
-            <h2 className="text-2xl font-bold text-dark mb-4">Your wishlist is empty</h2>
-            <p className="text-gray mb-8 max-w-sm mx-auto">Found something you love? Save it here to buy it later!</p>
-            <Button asChild className="bg-primary hover:bg-primary-dark font-bold px-10 h-14 text-lg rounded-xl">
-              <Link href="/products">EXPLORE PRODUCTS</Link>
+            <h2 className="text-lg font-black text-zinc-900 mb-2">Your wishlist is empty</h2>
+            <p className="text-xs text-zinc-500 mb-6 leading-relaxed">Save your favorite tech gadgets here to monitor discounts and order them later!</p>
+            <Button asChild className="bg-primary hover:bg-primary/95 font-black text-xs uppercase tracking-wider px-8 h-10 rounded-lg shadow-sm">
+              <Link href="/products">Explore Products</Link>
             </Button>
           </div>
         ) : (
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 xl:grid-cols-5 gap-6">
-            {items.map((item) => (
-              <div key={item.id} className="group bg-white rounded-2xl border hover:border-primary transition-all duration-300 shadow-sm hover:shadow-xl overflow-hidden flex flex-col h-full">
-                <div className="relative h-56 bg-muted">
-                  <Image src={item.image} alt={item.name} fill className="object-cover" />
-                  <button 
-                    onClick={() => toggleItem(item)}
-                    className="absolute top-3 right-3 w-9 h-9 rounded-full bg-white shadow-md flex items-center justify-center text-red-500 hover:bg-red-50"
-                  >
-                    <Trash2 size={16} />
-                  </button>
-                </div>
-                <div className="p-5 flex flex-col flex-grow">
-                  <h3 className="font-bold text-dark line-clamp-2 min-h-12 leading-tight mb-3">
-                    {item.name}
-                  </h3>
-                  <div className="mt-auto">
-                    <p className="text-xl font-price font-extrabold text-primary mb-4">
-                      ৳{item.price.toLocaleString()}
-                    </p>
-                    <Button 
-                      onClick={() => handleMoveToCart(item)}
-                      className="w-full bg-primary hover:bg-primary-dark text-white font-bold gap-2 rounded-xl h-11"
-                    >
-                      <ShoppingCart size={16} />
-                      MOVE TO CART
-                    </Button>
-                  </div>
-                </div>
-              </div>
+          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 gap-3.5">
+            {wishlistProducts.map((product) => (
+              <ProductCard key={product.id} product={product} />
             ))}
           </div>
         )}

@@ -14,6 +14,7 @@ const database_module_1 = require("./infrastructure/database/database.module");
 const auth_module_1 = require("./modules/auth/auth.module");
 const cart_module_1 = require("./modules/cart/cart.module");
 const catalog_module_1 = require("./modules/catalog/catalog.module");
+const content_module_1 = require("./modules/content/content.module");
 const health_module_1 = require("./modules/health/health.module");
 const inventory_module_1 = require("./modules/inventory/inventory.module");
 const orders_module_1 = require("./modules/orders/orders.module");
@@ -36,6 +37,7 @@ exports.AppModule = AppModule = __decorate([
             auth_module_1.AuthModule,
             users_module_1.UsersModule,
             catalog_module_1.CatalogModule,
+            content_module_1.ContentModule,
             inventory_module_1.InventoryModule,
             cart_module_1.CartModule,
             promotions_module_1.PromotionsModule,

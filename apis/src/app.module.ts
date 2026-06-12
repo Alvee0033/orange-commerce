@@ -6,6 +6,7 @@ import { DatabaseModule } from './infrastructure/database/database.module';
 import { AuthModule } from './modules/auth/auth.module';
 import { CartModule } from './modules/cart/cart.module';
 import { CatalogModule } from './modules/catalog/catalog.module';
+import { ContentModule } from './modules/content/content.module';
 import { HealthModule } from './modules/health/health.module';
 import { InventoryModule } from './modules/inventory/inventory.module';
 import { OrdersModule } from './modules/orders/orders.module';
@@ -25,6 +26,7 @@ import { UsersModule } from './modules/users/users.module';
     AuthModule,
     UsersModule,
     CatalogModule,
+    ContentModule,
     InventoryModule,
     CartModule,
     PromotionsModule,

@@ -205,7 +205,7 @@ export default function AdminProductsPage() {
               </label>
             </div>
 
-            <DialogFooter className="rounded-b-[28px] border-slate-100 bg-slate-50/80 px-6 py-4 dark:border-slate-800 dark:bg-slate-900/80">
+            <DialogFooter className="m-0 rounded-b-2xl border-slate-100 bg-slate-50/80 px-5 py-3 dark:border-slate-800 dark:bg-slate-900/80">
               <button
                 type="button"
                 onClick={() => {

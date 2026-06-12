@@ -122,10 +122,10 @@ const ProductListContent = () => {
   };
 
   return (
-    <div className="container mx-auto px-4 py-8">
+    <div className="container mx-auto px-4 py-4">
       <div className="flex flex-col lg:flex-row gap-8">
         {/* Desktop Sidebar Filters */}
-        <aside className="hidden lg:block w-64 flex-shrink-0 space-y-8">
+        <aside className="hidden lg:block w-64 flex-shrink-0 space-y-8 sticky top-24 self-start">
           <FilterSection 
             priceRange={priceRange} 
             setPriceRange={setPriceRange}
@@ -188,10 +188,10 @@ const ProductListContent = () => {
           </div>
 
           {loading ? (
-            <div className="grid grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
-              {[...Array(8)].map((_, i) => (
+            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 gap-3.5">
+              {[...Array(12)].map((_, i) => (
                 <div key={i} className="space-y-4">
-                  <Skeleton className="h-64 rounded-xl w-full" />
+                  <Skeleton className="h-48 rounded-xl w-full" />
                   <Skeleton className="h-4 w-3/4" />
                   <Skeleton className="h-4 w-1/2" />
                 </div>
@@ -216,7 +216,7 @@ const ProductListContent = () => {
               </Button>
             </div>
           ) : (
-            <div className="grid grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 gap-3.5">
               {filteredProducts.map(product => (
                 <ProductCard key={product.id} product={product} />
               ))}

@@ -3,7 +3,7 @@ import { Check, ShieldCheck, Truck, RefreshCw, CreditCard } from 'lucide-react';
 
 const WhyUsSection = () => {
   return (
-    <section className="py-16 bg-primary-light relative overflow-hidden">
+    <section className="py-8 bg-primary-light relative overflow-hidden">
       {/* Background patterns */}
       <div className="absolute top-0 right-0 w-64 h-64 border-[40px] border-primary/5 rounded-full translate-x-1/2 -translate-y-1/2" />
       <div className="absolute bottom-0 left-0 w-48 h-48 border-[20px] border-primary/5 rotate-45 -translate-x-1/2 translate-y-1/2" />

@@ -2,6 +2,7 @@
 
 import React, { Suspense } from 'react';
 import Link from 'next/link';
+import { routeBuilders, routes } from '@/lib/routes';
 import { motion } from 'framer-motion';
 import { CheckCircle2, Truck, ShoppingBag, ArrowRight, Printer, Share2 } from 'lucide-react';
 import { useSearchParams } from 'next/navigation';
@@ -47,7 +48,7 @@ const OrderSuccessContent = () => {
             <h4 className="font-bold text-dark text-left mb-1">Track Order</h4>
             <p className="text-gray text-xs text-left mb-4">See exactly where your package is in real-time.</p>
             <Button asChild variant="link" className="p-0 h-auto text-primary font-bold group-hover:translate-x-1 transition-transform">
-              <Link href={`/track-order?id=${orderId}`}>Track Now <ArrowRight size={14} className="ml-1" /></Link>
+              <Link href={routeBuilders.trackOrderById(orderId)}>Track Now <ArrowRight size={14} className="ml-1" /></Link>
             </Button>
           </div>
 
@@ -58,7 +59,7 @@ const OrderSuccessContent = () => {
             <h4 className="font-bold text-dark text-left mb-1">Continue Shopping</h4>
             <p className="text-gray text-xs text-left mb-4">Explore more gadgets and tech accessories.</p>
             <Button asChild variant="link" className="p-0 h-auto text-primary font-bold group-hover:translate-x-1 transition-transform">
-              <Link href="/products">Go to Shop <ArrowRight size={14} className="ml-1" /></Link>
+              <Link href={routes.products}>Go to Shop <ArrowRight size={14} className="ml-1" /></Link>
             </Button>
           </div>
         </div>

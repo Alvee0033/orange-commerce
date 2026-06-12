@@ -1,5 +1,6 @@
 import React from 'react';
 import Link from 'next/link';
+import { routes } from '@/lib/routes';
 import { Facebook, Youtube, Instagram, Twitter, Mail, MapPin, Phone } from 'lucide-react';
 import { Input } from '@/components/ui/input';
 import { Button } from '@/components/ui/button';
@@ -11,7 +12,7 @@ const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
           {/* Logo & Brand */}
           <div className="space-y-6">
-            <Link href="/" className="flex items-center gap-2">
+            <Link href={routes.home} className="flex items-center gap-2">
               <div className="w-8 h-8 rounded-full bg-primary flex items-center justify-center">
                 <span className="text-white font-bold text-xl">O</span>
               </div>
@@ -46,11 +47,11 @@ const Footer = () => {
               Quick Links
             </h3>
             <ul className="space-y-4 text-gray-400 text-sm">
-              <li><Link href="/about" className="hover:text-primary transition-colors underline-offset-4 hover:underline">About Us</Link></li>
-              <li><Link href="/products" className="hover:text-primary transition-colors underline-offset-4 hover:underline">All Products</Link></li>
-              <li><Link href="/offers" className="hover:text-primary transition-colors underline-offset-4 hover:underline">Special Offers</Link></li>
-              <li><Link href="/blog" className="hover:text-primary transition-colors underline-offset-4 hover:underline">Latest News</Link></li>
-              <li><Link href="/contact" className="hover:text-primary transition-colors underline-offset-4 hover:underline">Contact Us</Link></li>
+              <li><Link href={routes.about} className="hover:text-primary transition-colors underline-offset-4 hover:underline">About Us</Link></li>
+              <li><Link href={routes.products} className="hover:text-primary transition-colors underline-offset-4 hover:underline">All Products</Link></li>
+              <li><Link href={routes.offers} className="hover:text-primary transition-colors underline-offset-4 hover:underline">Special Offers</Link></li>
+              <li><Link href={routes.blog} className="hover:text-primary transition-colors underline-offset-4 hover:underline">Latest News</Link></li>
+              <li><Link href={routes.contact} className="hover:text-primary transition-colors underline-offset-4 hover:underline">Contact Us</Link></li>
             </ul>
           </div>
 
@@ -61,12 +62,12 @@ const Footer = () => {
               Customer Service
             </h3>
             <ul className="space-y-4 text-gray-400 text-sm">
-              <li><Link href="/track-order" className="text-primary font-bold hover:underline underline-offset-4">Track Your Order</Link></li>
-              <li><Link href="/shipping" className="hover:text-primary transition-colors underline-offset-4 hover:underline">Shipping & Delivery</Link></li>
-              <li><Link href="/returns" className="hover:text-primary transition-colors underline-offset-4 hover:underline">Returns & Refund</Link></li>
-              <li><Link href="/faq" className="hover:text-primary transition-colors underline-offset-4 hover:underline">FAQs</Link></li>
-              <li><Link href="/privacy" className="hover:text-primary transition-colors underline-offset-4 hover:underline">Privacy Policy</Link></li>
-              <li><Link href="/terms" className="hover:text-primary transition-colors underline-offset-4 hover:underline">Terms & Conditions</Link></li>
+              <li><Link href={routes.trackOrder} className="text-primary font-bold hover:underline underline-offset-4">Track Your Order</Link></li>
+              <li><Link href={routes.shipping} className="hover:text-primary transition-colors underline-offset-4 hover:underline">Shipping & Delivery</Link></li>
+              <li><Link href={routes.returns} className="hover:text-primary transition-colors underline-offset-4 hover:underline">Returns & Refund</Link></li>
+              <li><Link href={routes.faq} className="hover:text-primary transition-colors underline-offset-4 hover:underline">FAQs</Link></li>
+              <li><Link href={routes.privacy} className="hover:text-primary transition-colors underline-offset-4 hover:underline">Privacy Policy</Link></li>
+              <li><Link href={routes.terms} className="hover:text-primary transition-colors underline-offset-4 hover:underline">Terms & Conditions</Link></li>
             </ul>
           </div>
 

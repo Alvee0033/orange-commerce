@@ -14,8 +14,9 @@ export default function ConditionalLayout({
 }) {
   const pathname = usePathname();
   const isAdmin = pathname?.startsWith("/admin");
+  const isAuth = pathname === "/login" || pathname === "/register";
 
-  if (isAdmin) {
+  if (isAdmin || isAuth) {
     return <main className="min-h-screen">{children}</main>;
   }
 

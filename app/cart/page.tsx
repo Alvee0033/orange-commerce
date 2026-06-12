@@ -40,70 +40,77 @@ const CartPage = () => {
         ) : (
           <div className="grid lg:grid-cols-3 gap-8">
             {/* Cart Items */}
-            <div className="lg:col-span-2 space-y-4">
-              <div className="bg-white rounded-2xl shadow-sm border overflow-hidden">
-                <div className="hidden md:grid grid-cols-6 gap-4 p-6 bg-gray-50 border-b text-xs font-bold text-gray uppercase tracking-widest">
-                  <div className="col-span-3">Product Detail</div>
-                  <div className="text-center">Price</div>
-                  <div className="text-center">Quantity</div>
-                  <div className="text-right">Total</div>
-                </div>
-                
-                <div className="divide-y">
-                  {items.map((item) => (
-                    <div key={item.id} className="p-4 md:p-6 grid grid-cols-1 md:grid-cols-6 gap-4 items-center">
-                      <div className="md:col-span-3 flex gap-4">
-                        <div className="relative w-20 h-20 md:w-24 md:h-24 rounded-xl overflow-hidden bg-muted border flex-shrink-0">
-                          <Image src={item.image} alt={item.name} fill className="object-cover" />
-                        </div>
-                        <div className="flex flex-col justify-center min-w-0">
-                          <h3 className="font-bold text-dark hover:text-primary transition-colors truncate">
-                            {item.name}
-                          </h3>
-                          <p className="text-xs text-gray uppercase tracking-widest mt-1">Tech Gadget</p>
-                          <button 
-                            onClick={() => removeItem(item.id)}
-                            className="flex items-center gap-1 text-xs text-red-500 font-bold hover:underline mt-2 self-start"
-                          >
-                            <Trash2 size={12} /> REMOVE
-                          </button>
-                        </div>
+            <div className="lg:col-span-2 space-y-6">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                {items.map((item) => (
+                  <div 
+                    key={item.id} 
+                    className="relative bg-white rounded-2xl border border-zinc-150 p-4 flex flex-col justify-between shadow-sm hover:shadow-[0_12px_24px_-8px_rgba(255,107,0,0.12)] hover:border-primary/30 transition-all duration-300 group"
+                  >
+                    {/* Top Row: Square Image & Remove Button */}
+                    <div className="relative aspect-square w-full rounded-xl overflow-hidden bg-zinc-50 border border-zinc-100 flex items-center justify-center p-6 mb-4 flex-shrink-0">
+                      <Image 
+                        src={item.image} 
+                        alt={item.name} 
+                        fill 
+                        className="object-contain p-4 group-hover:scale-105 transition-transform duration-300" 
+                      />
+                      
+                      {/* Floating Remove Button */}
+                      <button 
+                        onClick={() => removeItem(item.id)}
+                        className="absolute top-3 right-3 w-8 h-8 rounded-full bg-white shadow-sm border border-zinc-100 flex items-center justify-center text-zinc-400 hover:text-red-500 hover:border-red-100 hover:shadow-md transition-all duration-200 active:scale-95"
+                        title="Remove item"
+                      >
+                        <Trash2 size={14} />
+                      </button>
+                    </div>
+
+                    {/* Middle: Name and Price */}
+                    <div className="flex-grow space-y-2 mb-4">
+                      <div className="space-y-0.5">
+                        <span className="text-[9px] font-bold text-primary/70 uppercase tracking-wider block">Tech Gadget</span>
+                        <h3 className="font-extrabold text-sm text-zinc-900 leading-tight line-clamp-2 group-hover:text-primary transition-colors duration-200">
+                          {item.name}
+                        </h3>
                       </div>
                       
-                      <div className="flex md:block justify-between items-center md:text-center">
-                         <span className="md:hidden text-xs font-bold text-gray uppercase">Price</span>
-                         <span className="font-bold text-dark">৳{item.price.toLocaleString()}</span>
-                      </div>
-                      
-                      <div className="flex md:block justify-between items-center">
-                        <span className="md:hidden text-xs font-bold text-gray uppercase">Quantity</span>
-                        <div className="flex items-center justify-center border-2 rounded-lg h-10 w-fit mx-auto md:mx-auto">
-                          <button 
-                            className="px-3 py-1 hover:bg-muted text-primary disabled:opacity-30"
-                            onClick={() => updateQuantity(item.id, item.quantity - 1)}
-                            disabled={item.quantity <= 1}
-                          >
-                            <Minus size={14} />
-                          </button>
-                          <span className="w-8 text-center font-bold text-sm text-dark">{item.quantity}</span>
-                          <button 
-                            className="px-3 py-1 hover:bg-muted text-primary"
-                            onClick={() => updateQuantity(item.id, item.quantity + 1)}
-                          >
-                            <Plus size={14} />
-                          </button>
-                        </div>
-                      </div>
-                      
-                      <div className="flex md:block justify-between items-center md:text-right">
-                         <span className="md:hidden text-xs font-bold text-gray uppercase">Total</span>
-                         <span className="font-price font-bold text-primary text-lg">
-                           ৳{(item.price * item.quantity).toLocaleString()}
-                         </span>
+                      <div className="flex items-baseline justify-between pt-1">
+                        <div className="text-xs text-zinc-400 font-medium">Unit Price:</div>
+                        <div className="font-black text-sm text-zinc-900">৳{item.price.toLocaleString()}</div>
                       </div>
                     </div>
-                  ))}
-                </div>
+
+                    {/* Bottom: Action bar with Quantity and Total */}
+                    <div className="border-t border-zinc-100 pt-3 flex items-center justify-between gap-4">
+                      {/* Sleek Quantity Capsule */}
+                      <div className="flex items-center border border-zinc-200 rounded-lg h-9 bg-zinc-50/50">
+                        <button 
+                          className="px-2.5 h-full hover:bg-zinc-100 text-zinc-500 hover:text-primary disabled:opacity-30 rounded-l-lg transition-colors"
+                          onClick={() => updateQuantity(item.id, item.quantity - 1)}
+                          disabled={item.quantity <= 1}
+                        >
+                          <Minus size={12} />
+                        </button>
+                        <span className="w-8 text-center font-bold text-xs text-zinc-800">{item.quantity}</span>
+                        <button 
+                          className="px-2.5 h-full hover:bg-zinc-100 text-zinc-500 hover:text-primary rounded-r-lg transition-colors"
+                          onClick={() => updateQuantity(item.id, item.quantity + 1)}
+                        >
+                          <Plus size={12} />
+                        </button>
+                      </div>
+
+                      {/* Item Subtotal */}
+                      <div className="text-right">
+                        <div className="text-[9px] text-zinc-400 font-extrabold uppercase tracking-widest leading-none">Subtotal</div>
+                        <div className="font-price font-extrabold text-primary text-base mt-0.5">
+                          ৳{(item.price * item.quantity).toLocaleString()}
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                ))}
               </div>
 
               <div className="flex flex-col sm:flex-row justify-between items-center gap-4 py-4">

@@ -3,6 +3,7 @@
 import React, { useState } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
+import { routes } from '@/lib/routes';
 import { CreditCard, Truck, ShieldCheck, MapPin, Phone, Mail, User, ChevronRight } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
@@ -49,7 +50,7 @@ const CheckoutPage = () => {
     
     setTimeout(() => {
       clearCart();
-      router.push(`/checkout/success?orderId=${orderId}`);
+      router.push(`${routes.checkoutSuccess}?orderId=${orderId}`);
     }, 2000);
   };
 
@@ -57,7 +58,7 @@ const CheckoutPage = () => {
     return (
       <div className="min-h-screen flex flex-col items-center justify-center p-4">
         <h2 className="text-2xl font-bold mb-4">Your cart is empty</h2>
-        <Button asChild><Link href="/products">Go Shopping</Link></Button>
+        <Button asChild><Link href={routes.products}>Go Shopping</Link></Button>
       </div>
     );
   }
@@ -220,7 +221,7 @@ const CheckoutPage = () => {
               </Button>
               
               <p className="text-[10px] text-gray text-center font-medium leading-relaxed">
-                By placing an order, you agree to Orange Commerce's <Link href="/terms" className="text-primary underline">Terms of Service</Link> and <Link href="/privacy" className="text-primary underline">Privacy Policy</Link>.
+                By placing an order, you agree to Orange Commerce's <Link href={routes.terms} className="text-primary underline">Terms of Service</Link> and <Link href={routes.privacy} className="text-primary underline">Privacy Policy</Link>.
               </p>
             </div>
           </div>

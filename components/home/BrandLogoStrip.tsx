@@ -6,7 +6,7 @@ import brands from '@/data/brands.json';
 
 const BrandLogoStrip = () => {
   return (
-    <section className="py-16 bg-white border-t border-b">
+    <section className="py-8 bg-white border-t border-b">
       <div className="container mx-auto px-4">
         <h2 className="text-center text-xl font-bold text-gray uppercase tracking-[0.3em] mb-12">
           Shop by <span className="text-primary">Brand</span>

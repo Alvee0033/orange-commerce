@@ -23,73 +23,73 @@ function Toggle({ enabled }: { enabled: boolean }) {
 
 export default function AdminSettingsPage() {
   return (
-    <div className="mx-auto max-w-2xl animate-in slide-in-from-right-4 space-y-6 pb-20 duration-500">
+    <div className="mx-auto max-w-xl animate-in slide-in-from-right-4 space-y-5 pb-20 duration-500">
       <div className="space-y-1">
-        <h3 className="text-2xl font-black tracking-tight">Configuration</h3>
-        <p className="text-sm text-slate-500">System parameters and security nodes</p>
+        <h3 className="text-xl font-black tracking-tight">Configuration</h3>
+        <p className="text-xs text-slate-500">Manage your store details and notification alerts</p>
       </div>
 
       <AdminCard className="overflow-hidden divide-y divide-slate-100 dark:divide-slate-800">
-        <div className="space-y-6 p-8">
-          <h4 className="flex items-center gap-2 text-xs font-black uppercase tracking-[3px] text-slate-400">
-            <ShieldCheck size={18} className="text-orange-600" />
-            Identity
+        <div className="space-y-5 p-5">
+          <h4 className="flex items-center gap-2 text-[10px] font-black uppercase tracking-[2px] text-slate-400">
+            <ShieldCheck size={16} className="text-orange-600" />
+            Store Details
           </h4>
-          <div className="grid grid-cols-1 gap-6">
-            <div className="space-y-2">
-              <label className="text-xs font-black uppercase tracking-widest text-slate-500">
-                Global Store Name
+          <div className="grid grid-cols-1 gap-4">
+            <div className="space-y-1.5">
+              <label className="text-[10px] font-black uppercase tracking-widest text-slate-500">
+                Store Name
               </label>
               <input
                 type="text"
                 defaultValue="Orange Commerce"
-                className="w-full rounded-2xl bg-slate-50 px-5 py-3 font-bold outline-none focus:ring-4 focus:ring-orange-500/10 dark:bg-slate-800"
+                className="w-full rounded-xl bg-slate-50 px-4 py-2.5 text-xs font-bold outline-none focus:ring-4 focus:ring-orange-500/10 dark:bg-slate-800"
               />
             </div>
-            <div className="space-y-2">
-              <label className="text-xs font-black uppercase tracking-widest text-slate-500">
-                Admin Access Key
+            <div className="space-y-1.5">
+              <label className="text-[10px] font-black uppercase tracking-widest text-slate-500">
+                Secret Access Key
               </label>
               <div className="flex gap-2">
                 <input
                   type="password"
                   value="••••••••••••"
                   readOnly
-                  className="flex-1 rounded-2xl bg-slate-50 px-5 py-3 font-bold outline-none dark:bg-slate-800"
+                  className="flex-1 rounded-xl bg-slate-50 px-4 py-2.5 text-xs font-bold outline-none dark:bg-slate-800"
                 />
-                <button className="rounded-2xl bg-slate-900 px-5 text-[10px] font-black uppercase text-white dark:bg-white dark:text-slate-900">
-                  Rotate
+                <button className="rounded-xl bg-slate-900 px-4 text-[9px] font-black uppercase text-white dark:bg-white dark:text-slate-900">
+                  Change Key
                 </button>
               </div>
             </div>
           </div>
         </div>
 
-        <div className="space-y-6 p-8">
-          <h4 className="flex items-center gap-2 text-xs font-black uppercase tracking-[3px] text-slate-400">
-            <Bell size={18} className="text-orange-600" />
-            Communication
+        <div className="space-y-5 p-5">
+          <h4 className="flex items-center gap-2 text-[10px] font-black uppercase tracking-[2px] text-slate-400">
+            <Bell size={16} className="text-orange-600" />
+            Notifications & Alerts
           </h4>
           {[
-            { label: "Real-time Sales Alerts", desc: "Push notifications for new transactions", enabled: true },
-            { label: "AI Stock Forecasting", desc: "Predict inventory needs automatically", enabled: true },
-            { label: "Global CDN Sync", desc: "Flush edge cache on every change", enabled: false },
+            { label: "Email me when someone buys", desc: "Get an email notification immediately after a checkout is completed", enabled: true },
+            { label: "Alert me when stock is getting low", desc: "Send an alert if any item stock falls below 10 units", enabled: true },
+            { label: "Synchronize database changes instantly", desc: "Update storefront content immediately when changes are made", enabled: false },
           ].map((item) => (
             <div key={item.label} className="group flex items-center justify-between">
               <div>
-                <p className="text-sm font-black transition-colors group-hover:text-orange-600">
+                <p className="text-xs font-black transition-colors group-hover:text-orange-600">
                   {item.label}
                 </p>
-                <p className="mt-0.5 text-xs font-medium text-slate-400">{item.desc}</p>
+                <p className="mt-0.5 text-[10px] font-medium text-slate-400">{item.desc}</p>
               </div>
               <Toggle enabled={item.enabled} />
             </div>
           ))}
         </div>
 
-        <div className="bg-slate-50 p-8 dark:bg-slate-800/50">
-          <button className="w-full rounded-2xl bg-slate-900 py-4 text-xs font-black uppercase tracking-[4px] text-white shadow-2xl transition-all hover:scale-[1.02] active:scale-[0.98] dark:bg-white dark:text-slate-900">
-            Commit System Updates
+        <div className="bg-slate-50 p-5 dark:bg-slate-800/50">
+          <button className="w-full rounded-xl bg-slate-900 py-3 text-xs font-black uppercase tracking-[3px] text-white shadow-lg transition-all hover:scale-[1.01] active:scale-[0.99] dark:bg-white dark:text-slate-900">
+            Save Settings
           </button>
         </div>
       </AdminCard>

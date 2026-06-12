@@ -7,7 +7,7 @@ import { motion } from 'framer-motion';
 
 const PromoBanners = () => {
   return (
-    <section className="py-20 bg-white">
+    <section className="py-10 bg-white">
       <div className="container mx-auto px-4">
         <div className="grid lg:grid-cols-2 gap-8">
           {/* Banner 1: Galaxy Series */}

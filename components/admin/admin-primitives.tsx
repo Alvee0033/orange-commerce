@@ -26,6 +26,40 @@ const badgeStyles: Record<BadgeVariant, string> = {
   ai: "bg-purple-100 text-purple-700 dark:bg-purple-900/30 dark:text-purple-400",
 };
 
+type StatCardColor = "orange" | "blue" | "emerald" | "purple" | "neutral";
+
+const colorStyles: Record<StatCardColor, {
+  bg: string;
+  text: string;
+  hoverBorder: string;
+}> = {
+  orange: {
+    bg: "bg-orange-50 text-orange-600 dark:bg-orange-950/20 dark:text-orange-400",
+    text: "text-orange-600 dark:text-orange-400",
+    hoverBorder: "hover:border-orange-500/40 hover:shadow-sm",
+  },
+  blue: {
+    bg: "bg-blue-50 text-blue-600 dark:bg-blue-950/20 dark:text-blue-400",
+    text: "text-blue-600 dark:text-blue-400",
+    hoverBorder: "hover:border-blue-500/40 hover:shadow-sm",
+  },
+  emerald: {
+    bg: "bg-emerald-50 text-emerald-600 dark:bg-emerald-950/20 dark:text-emerald-400",
+    text: "text-emerald-600 dark:text-emerald-400",
+    hoverBorder: "hover:border-emerald-500/40 hover:shadow-sm",
+  },
+  purple: {
+    bg: "bg-purple-50 text-purple-600 dark:bg-purple-950/20 dark:text-purple-400",
+    text: "text-purple-600 dark:text-purple-400",
+    hoverBorder: "hover:border-purple-500/40 hover:shadow-sm",
+  },
+  neutral: {
+    bg: "bg-slate-50 text-slate-600 dark:bg-slate-800 dark:text-slate-300",
+    text: "text-slate-600 dark:text-slate-300",
+    hoverBorder: "hover:border-slate-300 dark:hover:border-slate-700 hover:shadow-sm",
+  },
+};
+
 export function AdminCard({
   children,
   className = "",
@@ -35,7 +69,7 @@ export function AdminCard({
 }) {
   return (
     <div
-      className={`rounded-3xl border border-slate-200 bg-white shadow-sm dark:border-slate-800 dark:bg-slate-900 ${className}`}
+      className={`rounded-2xl border border-slate-200 bg-white shadow-xs transition-colors dark:border-slate-800/80 dark:bg-slate-900/90 ${className}`}
     >
       {children}
     </div>
@@ -51,7 +85,7 @@ export function AdminBadge({
 }) {
   return (
     <span
-      className={`rounded-full px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider ${badgeStyles[variant]}`}
+      className={`rounded-full px-2 py-0.5 text-[9px] font-bold uppercase tracking-wider ${badgeStyles[variant]}`}
     >
       {children}
     </span>
@@ -64,33 +98,36 @@ export function AdminStatCard({
   trend,
   icon: Icon,
   trendType = "up",
+  color = "neutral",
 }: {
   title: string;
   value: string;
   trend: string;
   icon: LucideIcon;
   trendType?: "up" | "down";
+  color?: StatCardColor;
 }) {
+  const styles = colorStyles[color];
   return (
-    <AdminCard className="group flex cursor-default flex-col gap-4 p-6 transition-all hover:border-orange-200">
+    <AdminCard className={`group flex cursor-default flex-col gap-2.5 p-4 transition-all duration-300 ${styles.hoverBorder}`}>
       <div className="flex items-start justify-between">
-        <div className="rounded-2xl bg-slate-50 p-3 text-slate-600 transition-all group-hover:bg-orange-600 group-hover:text-white dark:bg-slate-800 dark:text-slate-300">
-          <Icon size={22} />
+        <div className={`rounded-xl p-2.5 transition-all group-hover:scale-105 duration-300 ${styles.bg}`}>
+          <Icon size={18} />
         </div>
         <div
-          className={`flex items-center gap-0.5 text-xs font-bold ${
+          className={`flex items-center gap-0.5 text-[10px] font-bold ${
             trendType === "up" ? "text-emerald-600" : "text-rose-600"
           }`}
         >
-          {trendType === "up" ? <ArrowUpRight size={14} /> : <ArrowDownRight size={14} />}
+          {trendType === "up" ? <ArrowUpRight size={12} /> : <ArrowDownRight size={12} />}
           {trend}
         </div>
       </div>
       <div>
-        <p className="text-sm font-semibold tracking-tight text-slate-500 dark:text-slate-400">
+        <p className="text-[10px] font-black uppercase tracking-widest text-slate-400 dark:text-slate-500">
           {title}
         </p>
-        <h3 className="mt-1 text-3xl font-black tracking-tighter text-slate-900 dark:text-white">
+        <h3 className="mt-0.5 text-2xl font-black tracking-tight text-slate-900 dark:text-white">
           {value}
         </h3>
       </div>

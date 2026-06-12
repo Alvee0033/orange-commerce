@@ -1,5 +1,6 @@
 import React from 'react';
 import Link from 'next/link';
+import { routes } from '@/lib/routes';
 import { Phone, Mail } from 'lucide-react';
 
 const TopBar = () => {
@@ -17,11 +18,11 @@ const TopBar = () => {
           </div>
         </div>
         <div className="flex items-center gap-6">
-          <Link href="/track-order" className="hover:underline">Track Order</Link>
+          <Link href={routes.trackOrder} className="hover:underline">Track Order</Link>
           <div className="flex items-center gap-4">
-            <Link href="/login" className="hover:underline">Login</Link>
+            <Link href={routes.login} className="hover:underline">Login</Link>
             <span className="opacity-50">|</span>
-            <Link href="/register" className="hover:underline">Register</Link>
+            <Link href={routes.register} className="hover:underline">Register</Link>
           </div>
         </div>
       </div>
